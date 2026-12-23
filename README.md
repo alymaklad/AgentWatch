@@ -14,6 +14,8 @@ Download [the interactive replay](portfolio/index.html) and open it locally to s
 
 **New to the project?** Start with [AgentWatch explained](docs/agentwatch-explained.md) for a plain-language walkthrough of the problem, the six milestones and what the results mean.
 
+For implementation details, read the [technical guide](docs/technical-guide.md) covering architecture, interfaces, adapters, storage, evaluators, the study pipeline and deployment.
+
 ## Public snapshot
 
 This repository starts from a reviewed source snapshot. Historical commit IDs in the reports refer to the original research workspace. Private captures, working instructions, review notes and original Git history stay outside this repository. Published decision tables retain anonymized labels with private explanations withheld. A public calendar rule summary replaces the case 43 explanation used by the scope test. The original manifests describe the study at scoring time. Run the [published comparison test](tests/test_aw18_results.py) to reconstruct the metrics without private inputs.

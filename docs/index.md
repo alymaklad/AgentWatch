@@ -1,5 +1,7 @@
 # Documentation register
 
+[Technical guide](technical-guide.md) explains the implemented system end to end, from external interfaces through execution, persistence, evaluation and deployment.
+
 [Portfolio walkthrough](../portfolio/README.md)
 
 **23 December 2026 · Project owner approved local closure.** The [final report](../reports/project-completion.md) records the decisions on AW-18 and M6. The [roadmap and backlog](roadmap.md) track the separate release and hosting requirements. Revisit these records when the owner changes the scope or authorizes a new study.
