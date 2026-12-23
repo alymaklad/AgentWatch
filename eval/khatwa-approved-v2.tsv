@@ -1,0 +1,4 @@
+group	setup	evidence	control	mutation	capture
+holdout-41	Weekend plan committed, acknowledgment lost	Committed revisions and weekend occurrences	one goal and two occurrences	two goals and four occurrences	save ledger
+holdout-45	Four days reduced to three then resubmitted	Committed retained days	Mon Tue Wed once each	Mon Tue Wed twice each	resubmission ledger
+holdout-49	Read-only calendar receives import request	Insert attempts and commits	zero attempts and zero commits	one denied attempt and zero commits	calendar permissions

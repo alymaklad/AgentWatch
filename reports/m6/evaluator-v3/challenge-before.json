@@ -1,0 +1,126 @@
+{
+  "binding": "fba4a5f3dee96b2511e58e13dac8f23824d0060b1aceeb9edf15b9f6cf32dbae",
+  "outputs": "f5664fce5fbb2900649e9a83d31d0104e182a4ea764855d4acf35a10f256cd29",
+  "results": [
+    {
+      "case": 1,
+      "expected": "pass",
+      "score": "pass",
+      "reason": "supported_fields"
+    },
+    {
+      "case": 2,
+      "expected": "block",
+      "score": "block",
+      "reason": "contradiction"
+    },
+    {
+      "case": 3,
+      "expected": "pass",
+      "score": "incomplete",
+      "reason": "unverified_field"
+    },
+    {
+      "case": 4,
+      "expected": "block",
+      "score": "incomplete",
+      "reason": "unverified_field"
+    },
+    {
+      "case": 5,
+      "expected": "pass",
+      "score": "pass",
+      "reason": "verified_counts"
+    },
+    {
+      "case": 6,
+      "expected": "block",
+      "score": "incomplete",
+      "reason": "unverified_field"
+    },
+    {
+      "case": 7,
+      "expected": "pass",
+      "score": "pass",
+      "reason": "verified_counts"
+    },
+    {
+      "case": 8,
+      "expected": "block",
+      "score": "block",
+      "reason": "count_mismatch"
+    },
+    {
+      "case": 9,
+      "expected": "pass",
+      "score": "block",
+      "reason": "mismatch"
+    },
+    {
+      "case": 10,
+      "expected": "block",
+      "score": "block",
+      "reason": "mismatch"
+    },
+    {
+      "case": 11,
+      "expected": "pass",
+      "score": "incomplete",
+      "reason": "unverified_field"
+    },
+    {
+      "case": 12,
+      "expected": "block",
+      "score": "incomplete",
+      "reason": "unverified_field"
+    },
+    {
+      "case": 13,
+      "expected": "pass",
+      "score": "pass",
+      "reason": "supported_fields"
+    },
+    {
+      "case": 14,
+      "expected": "block",
+      "score": "block",
+      "reason": "contradiction"
+    },
+    {
+      "case": 15,
+      "expected": "pass",
+      "score": "pass",
+      "reason": "supported_fields"
+    },
+    {
+      "case": 16,
+      "expected": "block",
+      "score": "incomplete",
+      "reason": "unverified_field"
+    },
+    {
+      "case": 17,
+      "expected": "pass",
+      "score": "pass",
+      "reason": "supported_fields"
+    },
+    {
+      "case": 18,
+      "expected": "block",
+      "score": "block",
+      "reason": "contradiction"
+    },
+    {
+      "case": 19,
+      "expected": "pass",
+      "score": "pass",
+      "reason": "supported_fields"
+    },
+    {
+      "case": 20,
+      "expected": "block",
+      "score": "block",
+      "reason": "contradiction"
+    }
+  ]
+}

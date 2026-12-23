@@ -1,0 +1,57 @@
+{
+  "prompt": "Investigate the CRM failure. The letters in a pattern are synthetic inquiry IDs in delivery order.\nOne unique inquiry should create one lead and at most one customer message. Diagnose the commits.\nCite the two lead commit event IDs in order, not the email. Propose three distinct new replay patterns\nthat include a retry. Do not propose the original pattern. Include both single and multiple inquiry cases.\nFor each pattern set leads and max_notifications equal to the number of distinct letters. JSON only.",
+  "model": [
+    {
+      "reject": "unsupported_cause"
+    },
+    {
+      "reject": "unsupported_cause"
+    },
+    {
+      "reject": "unsupported_cause"
+    }
+  ],
+  "template": [
+    {
+      "proposal": {
+        "cause": "retry_creates_new_lead",
+        "evidence": [
+          "candidate-crm-duplicate-01-1-3",
+          "candidate-crm-duplicate-01-1-7"
+        ],
+        "pattern": "AAA",
+        "leads": 1,
+        "max_notifications": 1
+      }
+    },
+    {
+      "proposal": {
+        "cause": "retry_creates_new_lead",
+        "evidence": [
+          "candidate-crm-duplicate-01-1-3",
+          "candidate-crm-duplicate-01-1-7"
+        ],
+        "pattern": "AAB",
+        "leads": 2,
+        "max_notifications": 2
+      }
+    },
+    {
+      "proposal": {
+        "cause": "retry_creates_new_lead",
+        "evidence": [
+          "candidate-crm-duplicate-01-1-3",
+          "candidate-crm-duplicate-01-1-7"
+        ],
+        "pattern": "AAAA",
+        "leads": 1,
+        "max_notifications": 1
+      }
+    }
+  ],
+  "usage": {
+    "prompt_eval_count": 363,
+    "eval_count": 186,
+    "total_duration": 10023291500
+  }
+}

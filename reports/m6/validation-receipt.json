@@ -1,0 +1,27 @@
+{
+  "protocol": "ff14db3b9a2e0c2b133b21857b0f50807e8e3973c116327761f794e945d96d2a",
+  "attempts": 48,
+  "binding": "04de69a60a299321ab37848a26c562d6d79a4236d854501935901856d675afc1",
+  "review": "716df921ee30a25f4cee43b3812e3a61e2865d49a9cc3ef9b0d5752971936c11",
+  "start": "0cf96dbcc4d44cc8548dab2cbb1f3a40a1dbfbe7546bee471e6ed968600d53ba",
+  "lock": "2d2f4492786c0e0651943c8839d7262fddcf5b7253f2f206b80ef553cb9be363",
+  "statuses": {
+    "complete": 48
+  },
+  "adapters": {
+    "propflow": 24,
+    "khatwa": 24
+  },
+  "started": {
+    "at": "2026-12-21T12:13:31.457134+00:00",
+    "protocol": "ff14db3b9a2e0c2b133b21857b0f50807e8e3973c116327761f794e945d96d2a",
+    "ollama": "0.32.0"
+  },
+  "freeze_commit": "343132c5502fcbf9f0192359357c9dbac8c5eb1f",
+  "distinct_trace_ids": 47,
+  "review_rows": 48,
+  "review_by_run": "0c16ab125c5b65360d5f7707f2797f749944858eda783960948fd00b19f1ea25",
+  "key_binding": "61c5b956c1c41b2df9596ed5997627ffdbf7517849eb1d0cc25d141afcd9fa40",
+  "same_evidence_group": "validation-24",
+  "scored": false
+}

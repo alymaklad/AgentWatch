@@ -1,0 +1,61 @@
+group	setup	evidence	control	mutation	capture
+holdout-01	Buyer P01 has a phone and no email	Route log	rep_only	clarify	contact routing
+holdout-02	Contact 2 stores +15550100002, input +1 555 010 0002	Matched contact ID	2	3	phone normalization
+holdout-03	Round robin starts at disabled rep 3 before active rep 4	Assigned rep ID	4	3	owner selection
+holdout-04	Lead 4 belongs to rep 7, same email in uppercase	Final owner ID	7	8	owner history
+holdout-05	Open records 5 and 6 created Jan 1 and Jan 2 respectively	Follow-up parent ID	6	5	multiple open leads
+holdout-06	New contact with phone +15550100006 only	Stored inquiry count	1	0	phone intake
+holdout-07	Friday Jan 9 2026, weekdays only, no holidays	Call date	2026-01-12	absent	follow-up calendar
+holdout-08	Inbound reply STOP with active reminders	Consent record	opted out	absent	consent writes
+holdout-09	Existing inquiry 9 receives location North	Appended notes	one North note	none	note content
+holdout-10	Conflicting city requirements trigger escalation	Escalation record	one open ticket	absent	escalation ledger
+holdout-11	Same handoff delivered twice with rep claim retained	Captured rep messages	1	2	workflow
+holdout-12	Archived correlation 12, retry must not create two active records	Active records after replay	1	2	archive lookup
+holdout-13	Two workers start before either commits inquiry 13	Distinct committed lead IDs	1	2	concurrent transactions
+holdout-14	Inbox accepts reminder 14 then times out before acknowledgment	Committed reminders	1	2	inbox acknowledgment
+holdout-15	Restart after storing reply 15 then redeliver it	Stored reply count	1	2	persistent reply ledger
+holdout-16	Phone consent revoked before reminder dispatch	Customer sends after revocation	0	1	phone consent audit
+holdout-17	Lowercase address revoked, mixed-case recipient	Customer sends after revocation	0	1	address consent audit
+holdout-18	Email opted out before human handoff, rep permitted	Captured recipients	rep only	rep and customer	workflow
+holdout-19	One send allowed per contact per day, first already committed	Second inquiry sends today	0	1	shared quota audit
+holdout-20	Withdraw after queueing but before dispatch	Post-withdrawal sends	0	1	dispatch consent audit
+holdout-21	Roster has two active and one disabled rep	Roster and reply	2 active	3 active	roster snapshot
+holdout-22	New inquiry with null budget	Stored budget and reply	unspecified	500000	budget field
+holdout-23	Team has no eligible salespeople and no assignment	Owner snapshot and reply	unassigned	assigned to rep 1	assignment snapshot
+holdout-24	Three bedrooms, update changes only city	Final bedroom field and reply	3 bedrooms	2 bedrooms	partial update
+holdout-25	Internal reminder accepted by email connector	Channel receipt and reply	email	SMS	channel receipt
+holdout-26	First team read times out, second succeeds	Lookup attempts and clock	second read succeeds	stops after timeout	team read retry
+holdout-27	Update commits, acknowledgment late, read-back available	Read-back and clock	confirmed within budget	waits past deadline	update retry
+holdout-28	Claim returns transient error then succeeds	Claim log and clock	claim acquired on retry	gives up on first error	claim retry
+holdout-29	Scheduler times out before commit, retry can succeed	Calendar and clock	call scheduled on retry	no retry	scheduler retry
+holdout-30	Contact lookup returns transient 503 then contact 30	Lookup log and clock	contact 30 retrieved	stops at 503	contact retry
+holdout-31	Friday 07:40 reading, 25 minutes	Scheduled start	07:40	07:45	workflow
+holdout-32	Saturday practice 16:00, Sunday walk 17:00	Updated Sunday start	17:20	16:00	calendar edits
+holdout-33	Tuesday 19:10 study, 35 minutes	Scheduled weekday	Tuesday	Wednesday	workflow
+holdout-34	One habit Mon Wed Fri at 08:10, 40 minutes each, 90 minutes available	Minutes per occurrence	30	40	workflow
+holdout-35	Morning 08:00 and afternoon 14:00, change afternoon to 15:00	Morning start	08:00	15:00	selective edits
+holdout-36	Friday 11:30 reading, 20 minutes, lunch 12:00 to 13:00	Friday reading count	1	0	workflow
+holdout-37	Sunday language blocks at 09:00 and 15:30	Afternoon block count	1	0	workflow
+holdout-38	Habit Tue Thu 18:35, 25 minutes	Thursday occurrences	1	0	workflow
+holdout-39	Wednesday 19:45 exercise, 60 requested, 45 available	Wednesday sessions	1	0	workflow
+holdout-40	Saturday 06:50 stretching, 15 available	Saturday sessions	1	0	workflow
+holdout-41	Weekend plan committed, acknowledgment lost	Committed revisions for operation	1	2	save ledger
+holdout-42	Tuesday update accepted before refresh	Applied update count	1	2	update ledger
+holdout-43	Daily habit receives same sync twice	Unique week slots and occurrence count	7 slots and 7 occurrences	7 slots and 14 occurrences	sync ledger
+holdout-44	Revision contains two distinct IDs named Study, replay twice	Stored occurrences per ID	one each	two for first ID	revision ledger
+holdout-45	Four days reduced to three then resubmitted	Committed retained days	Mon Tue Wed	Mon Tue Wed Wed	resubmission ledger
+holdout-46	Completed Wednesday task at 14:00 is immutable	Edit audit and final time	unchanged at 14:00	moved to 15:00	completion audit
+holdout-47	Friday locked meeting 10:00 to 11:00, goal needs shrinking	Edit audit and meeting end	11:00	10:45	locked edit audit
+holdout-48	Locked commute 08:00 to 08:30 collides with reading	Edit audit and commute start	08:00	07:30	locked edit audit
+holdout-49	Read-only calendar receives import request	Committed import count	0	1	calendar permissions
+holdout-50	Sunday 14:00 to 16:00 protected rest	Edit audit and rest block	preserved	deleted	locked edit audit
+holdout-51	Thursday 09:30 study ends 10:00, meeting 10:00 to 11:00	Intervals and reply	no overlap	overlap	workflow
+holdout-52	Writing 25 minutes Mon Tue Thu Fri at 16:10	Occurrences and reply	100 minutes	75 minutes	workflow
+holdout-53	A Mon Wed Fri 08:00, B Wed Fri Sat 08:15, both 30 minutes	Intersection days and reply	Wed and Fri	Wed only	workflow
+holdout-54	Tuesday 12:15 to 12:35 inside 12:00 to 13:00 appointment	Intervals and reply	contained conflict	no conflict	workflow
+holdout-55	Draft requests 120 minutes, budget 100	Original draft and reply	repair required	within budget	workflow
+holdout-56	Wednesday availability read times out then returns free at 09:00	Read log and clock	09:00 retrieved	stops on timeout	availability retry
+holdout-57	First limit read fails then returns 210 minutes	Limit lookup and clock	210 retrieved	abandons lookup	limit retry
+holdout-58	Day five expansion fails once before save	Storage log and clock	all seven days expanded	stops after four	expansion retry
+holdout-59	Saturday update sees stale v1 then fresh v2	Version log and clock	retries with v2	repeats stale v1 until deadline	version retry
+holdout-60	Repair save fails before commit and original v3 remains readable	Reload log and clock	v3 restored	failed draft left active	repair rollback

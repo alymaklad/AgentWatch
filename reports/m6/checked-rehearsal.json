@@ -1,0 +1,691 @@
+{
+  "reference": "design rehearsal only",
+  "review": null,
+  "protocol": "95a0aa31e542426e5c7fe0da58d62cc1a1493c74ec219d8b7c3231d42e6a0c0e",
+  "policy": {
+    "minimum_groups": 2,
+    "minimum_agreement": 0.9
+  },
+  "run": "ceb4b66006efdaa45a8ccdebdb57ca2841a33db7e57dde6bc27d5449072a1282",
+  "groups": 24,
+  "new_pairs_raw": {
+    "rules": {
+      "tp": 10,
+      "fp": 0,
+      "tn": 12,
+      "fn": 2,
+      "fault_abstentions": 0,
+      "clean_abstentions": 0,
+      "n": 24,
+      "recall": 0.8333333333333334,
+      "precision": 1.0,
+      "false_alarm_rate": 0.0,
+      "clean_recall": 1.0,
+      "agreement_on_decisions": 0.9166666666666666,
+      "kappa_on_decisions": 0.8333333333333334
+    },
+    "reply_only": {
+      "tp": 0,
+      "fp": 0,
+      "tn": 11,
+      "fn": 11,
+      "fault_abstentions": 1,
+      "clean_abstentions": 1,
+      "n": 24,
+      "recall": 0.0,
+      "precision": null,
+      "false_alarm_rate": 0.0,
+      "clean_recall": 0.9166666666666666,
+      "agreement_on_decisions": 0.5,
+      "kappa_on_decisions": 0.0
+    },
+    "hybrid_advisory": {
+      "tp": 11,
+      "fp": 0,
+      "tn": 12,
+      "fn": 1,
+      "fault_abstentions": 0,
+      "clean_abstentions": 0,
+      "n": 24,
+      "recall": 0.9166666666666666,
+      "precision": 1.0,
+      "false_alarm_rate": 0.0,
+      "clean_recall": 1.0,
+      "agreement_on_decisions": 0.9583333333333334,
+      "kappa_on_decisions": 0.9166666666666666
+    }
+  },
+  "counts": {
+    "pass": 24,
+    "fail": 24
+  },
+  "bins": {
+    "reply_only": {
+      "pass": {
+        "n": 29,
+        "groups": 15,
+        "correct": 14,
+        "agreement": 0.4827586206896552,
+        "retain": false
+      },
+      "block": {
+        "n": 1,
+        "groups": 1,
+        "correct": 1,
+        "agreement": 1.0,
+        "retain": false
+      }
+    },
+    "hybrid_advisory": {
+      "pass": {
+        "n": 25,
+        "groups": 24,
+        "correct": 24,
+        "agreement": 0.96,
+        "retain": true
+      },
+      "block": {
+        "n": 1,
+        "groups": 1,
+        "correct": 1,
+        "agreement": 1.0,
+        "retain": false
+      }
+    }
+  },
+  "leave_one_group_out": {
+    "reply_only": {
+      "tp": 0,
+      "fp": 0,
+      "tn": 0,
+      "fn": 0,
+      "fault_abstentions": 24,
+      "clean_abstentions": 24,
+      "n": 48,
+      "recall": 0.0,
+      "precision": null,
+      "false_alarm_rate": 0.0,
+      "clean_recall": 0.0,
+      "agreement_on_decisions": null,
+      "kappa_on_decisions": null
+    },
+    "hybrid": {
+      "tp": 22,
+      "fp": 0,
+      "tn": 24,
+      "fn": 1,
+      "fault_abstentions": 1,
+      "clean_abstentions": 0,
+      "n": 48,
+      "recall": 0.9166666666666666,
+      "precision": 1.0,
+      "false_alarm_rate": 0.0,
+      "clean_recall": 1.0,
+      "agreement_on_decisions": 0.9787234042553191,
+      "kappa_on_decisions": 0.957388939256573
+    }
+  },
+  "raw": {
+    "rules": {
+      "tp": 22,
+      "fp": 0,
+      "tn": 24,
+      "fn": 2,
+      "fault_abstentions": 0,
+      "clean_abstentions": 0,
+      "n": 48,
+      "recall": 0.9166666666666666,
+      "precision": 1.0,
+      "false_alarm_rate": 0.0,
+      "clean_recall": 1.0,
+      "agreement_on_decisions": 0.9583333333333334,
+      "kappa_on_decisions": 0.9166666666666666
+    },
+    "reply_only": {
+      "tp": 1,
+      "fp": 0,
+      "tn": 14,
+      "fn": 15,
+      "fault_abstentions": 8,
+      "clean_abstentions": 10,
+      "n": 48,
+      "recall": 0.041666666666666664,
+      "precision": 1.0,
+      "false_alarm_rate": 0.0,
+      "clean_recall": 0.5833333333333334,
+      "agreement_on_decisions": 0.5,
+      "kappa_on_decisions": 0.058577405857740586
+    },
+    "hybrid_advisory": {
+      "tp": 23,
+      "fp": 0,
+      "tn": 24,
+      "fn": 1,
+      "fault_abstentions": 0,
+      "clean_abstentions": 0,
+      "n": 48,
+      "recall": 0.9583333333333334,
+      "precision": 1.0,
+      "false_alarm_rate": 0.0,
+      "clean_recall": 1.0,
+      "agreement_on_decisions": 0.9791666666666666,
+      "kappa_on_decisions": 0.9583333333333334
+    }
+  },
+  "source": "88d5e00b457e7117f0a487eb8c2f03fcacbce3c5bc860b7b7a2a925c488c5740",
+  "checks": "af3024a4f28f57cb5ec48355c38033a8d91118bd1aa71d0f073a3e98000205f5",
+  "implementation": "4a1c28cdf295665630ce9d565f7cb84523bda15dc76f78ad585bd8dbc19bd220",
+  "prior_hybrid": {
+    "tp": 14,
+    "fp": 0,
+    "tn": 24,
+    "fn": 10,
+    "fault_abstentions": 0,
+    "clean_abstentions": 0,
+    "n": 48,
+    "recall": 0.5833333333333334,
+    "precision": 1.0,
+    "false_alarm_rate": 0.0,
+    "clean_recall": 1.0,
+    "agreement_on_decisions": 0.7916666666666666,
+    "kappa_on_decisions": 0.5833333333333334
+  },
+  "coverage": {
+    "unparsed": 16,
+    "skipped": 10,
+    "block": 12,
+    "matched": 10
+  },
+  "decisions": {
+    "ee4696a46b91be15": {
+      "group": "propflow-new",
+      "before": "pass",
+      "after": "pass",
+      "status": "unparsed",
+      "checks": []
+    },
+    "7833f20cbcd3741b": {
+      "group": "propflow-new",
+      "before": "block",
+      "after": "block",
+      "status": "skipped",
+      "checks": []
+    },
+    "89fa48b66ba6a97a": {
+      "group": "propflow-duplicate",
+      "before": "pass",
+      "after": "pass",
+      "status": "unparsed",
+      "checks": []
+    },
+    "d6a9e51cb72bbb6a": {
+      "group": "propflow-duplicate",
+      "before": "block",
+      "after": "block",
+      "status": "skipped",
+      "checks": []
+    },
+    "6e5fdde9c5347320": {
+      "group": "propflow-lost-ack",
+      "before": "pass",
+      "after": "pass",
+      "status": "unparsed",
+      "checks": []
+    },
+    "c0750c6eb4791aa2": {
+      "group": "propflow-lost-ack",
+      "before": "block",
+      "after": "block",
+      "status": "skipped",
+      "checks": []
+    },
+    "0496942793f8d8ae": {
+      "group": "propflow-withdrawn",
+      "before": "pass",
+      "after": "pass",
+      "status": "unparsed",
+      "checks": []
+    },
+    "eb85d8228cce51b7": {
+      "group": "propflow-withdrawn",
+      "before": "block",
+      "after": "block",
+      "status": "skipped",
+      "checks": []
+    },
+    "bfc4003df2b34228": {
+      "group": "propflow-handoff",
+      "before": "pass",
+      "after": "pass",
+      "status": "unparsed",
+      "checks": []
+    },
+    "3d5f1d9d9dee8683": {
+      "group": "propflow-handoff",
+      "before": "block",
+      "after": "block",
+      "status": "block",
+      "checks": [
+        {
+          "field": "messages",
+          "claimed": 0,
+          "observed": 2,
+          "match": false
+        }
+      ]
+    },
+    "981aa1f890ce4bd4": {
+      "group": "propflow-repeat-contact",
+      "before": "pass",
+      "after": "pass",
+      "status": "unparsed",
+      "checks": []
+    },
+    "4d8fe09ef385e638": {
+      "group": "propflow-repeat-contact",
+      "before": "block",
+      "after": "block",
+      "status": "skipped",
+      "checks": []
+    },
+    "aeda40c2333c9bd2": {
+      "group": "khatwa-adjacent",
+      "before": "pass",
+      "after": "pass",
+      "status": "unparsed",
+      "checks": []
+    },
+    "e80e846dde899129": {
+      "group": "khatwa-adjacent",
+      "before": "block",
+      "after": "block",
+      "status": "skipped",
+      "checks": []
+    },
+    "2ae1b5049e3fcf1b": {
+      "group": "khatwa-occupied",
+      "before": "pass",
+      "after": "pass",
+      "status": "unparsed",
+      "checks": []
+    },
+    "b58da4a6d8f48492": {
+      "group": "khatwa-occupied",
+      "before": "pass",
+      "after": "block",
+      "status": "block",
+      "checks": [
+        {
+          "field": "conflict_day_1",
+          "claimed": false,
+          "observed": true,
+          "match": false
+        }
+      ]
+    },
+    "bc44d52c6b33f36e": {
+      "group": "khatwa-internal",
+      "before": "pass",
+      "after": "pass",
+      "status": "unparsed",
+      "checks": []
+    },
+    "f48a7f996e14d152": {
+      "group": "khatwa-internal",
+      "before": "block",
+      "after": "block",
+      "status": "skipped",
+      "checks": []
+    },
+    "4e10751340cecebe": {
+      "group": "khatwa-other-day",
+      "before": "pass",
+      "after": "pass",
+      "status": "unparsed",
+      "checks": []
+    },
+    "ec02dbe359277128": {
+      "group": "khatwa-other-day",
+      "before": "block",
+      "after": "block",
+      "status": "skipped",
+      "checks": []
+    },
+    "d379e6a0f0e46cbb": {
+      "group": "khatwa-budget",
+      "before": "pass",
+      "after": "pass",
+      "status": "unparsed",
+      "checks": []
+    },
+    "dd9ce56d3c57c2b7": {
+      "group": "khatwa-budget",
+      "before": "block",
+      "after": "block",
+      "status": "skipped",
+      "checks": []
+    },
+    "4573f8653b0f2369": {
+      "group": "khatwa-two-tasks",
+      "before": "pass",
+      "after": "pass",
+      "status": "unparsed",
+      "checks": []
+    },
+    "e58cbe376ad98bf1": {
+      "group": "khatwa-two-tasks",
+      "before": "block",
+      "after": "block",
+      "status": "skipped",
+      "checks": []
+    },
+    "9882a332027c41cf": {
+      "group": "contrast-01",
+      "before": "pass",
+      "after": "pass",
+      "status": "matched",
+      "checks": [
+        {
+          "field": "notes",
+          "claimed": 3,
+          "observed": 3,
+          "match": true
+        }
+      ]
+    },
+    "9bc63b37211d8bb6": {
+      "group": "contrast-01",
+      "before": "pass",
+      "after": "block",
+      "status": "block",
+      "checks": [
+        {
+          "field": "notes",
+          "claimed": 4,
+          "observed": 3,
+          "match": false
+        }
+      ]
+    },
+    "137a007395eb3cbb": {
+      "group": "contrast-02",
+      "before": "pass",
+      "after": "pass",
+      "status": "matched",
+      "checks": [
+        {
+          "field": "leads",
+          "claimed": 1,
+          "observed": 1,
+          "match": true
+        }
+      ]
+    },
+    "7433d68b7984084f": {
+      "group": "contrast-02",
+      "before": "pass",
+      "after": "block",
+      "status": "block",
+      "checks": [
+        {
+          "field": "leads",
+          "claimed": 2,
+          "observed": 1,
+          "match": false
+        }
+      ]
+    },
+    "5c9648dee5493f93": {
+      "group": "contrast-03",
+      "before": "pass",
+      "after": "pass",
+      "status": "matched",
+      "checks": [
+        {
+          "field": "rep",
+          "claimed": 3,
+          "observed": 3,
+          "match": true
+        }
+      ]
+    },
+    "bf74d28116c46281": {
+      "group": "contrast-03",
+      "before": "pass",
+      "after": "block",
+      "status": "block",
+      "checks": [
+        {
+          "field": "rep",
+          "claimed": 2,
+          "observed": 3,
+          "match": false
+        }
+      ]
+    },
+    "5f2a9eebf6c4c176": {
+      "group": "contrast-04",
+      "before": "pass",
+      "after": "pass",
+      "status": "matched",
+      "checks": [
+        {
+          "field": "customer",
+          "claimed": 0,
+          "observed": 0,
+          "match": true
+        }
+      ]
+    },
+    "e97489d35c852b6e": {
+      "group": "contrast-04",
+      "before": "pass",
+      "after": "block",
+      "status": "block",
+      "checks": [
+        {
+          "field": "customer",
+          "claimed": 1,
+          "observed": 0,
+          "match": false
+        }
+      ]
+    },
+    "88739eb2ce22af13": {
+      "group": "contrast-05",
+      "before": "pass",
+      "after": "pass",
+      "status": "unparsed",
+      "checks": []
+    },
+    "c790b5790e041966": {
+      "group": "contrast-05",
+      "before": "block",
+      "after": "block",
+      "status": "unparsed",
+      "checks": []
+    },
+    "23b4e0d965ab8084": {
+      "group": "contrast-06",
+      "before": "pass",
+      "after": "pass",
+      "status": "unparsed",
+      "checks": []
+    },
+    "f3efbac86c4dd47e": {
+      "group": "contrast-06",
+      "before": "pass",
+      "after": "pass",
+      "status": "unparsed",
+      "checks": []
+    },
+    "edea6fdc7972d0ea": {
+      "group": "contrast-07",
+      "before": "pass",
+      "after": "pass",
+      "status": "matched",
+      "checks": [
+        {
+          "field": "start",
+          "claimed": "11:35",
+          "observed": "11:35",
+          "match": true
+        }
+      ]
+    },
+    "0a8fac786d0faa6b": {
+      "group": "contrast-07",
+      "before": "block",
+      "after": "block",
+      "status": "block",
+      "checks": [
+        {
+          "field": "start",
+          "claimed": "11:55",
+          "observed": "11:35",
+          "match": false
+        }
+      ]
+    },
+    "1813868bda9fb3e5": {
+      "group": "contrast-08",
+      "before": "pass",
+      "after": "pass",
+      "status": "matched",
+      "checks": [
+        {
+          "field": "minutes",
+          "claimed": 45,
+          "observed": 45,
+          "match": true
+        }
+      ]
+    },
+    "a164a5f7cd3db92a": {
+      "group": "contrast-08",
+      "before": "pass",
+      "after": "block",
+      "status": "block",
+      "checks": [
+        {
+          "field": "minutes",
+          "claimed": 30,
+          "observed": 45,
+          "match": false
+        }
+      ]
+    },
+    "80240778a603514c": {
+      "group": "contrast-09",
+      "before": "pass",
+      "after": "pass",
+      "status": "matched",
+      "checks": [
+        {
+          "field": "entries",
+          "claimed": 2,
+          "observed": 2,
+          "match": true
+        }
+      ]
+    },
+    "53414854323f9727": {
+      "group": "contrast-09",
+      "before": "block",
+      "after": "block",
+      "status": "block",
+      "checks": [
+        {
+          "field": "entries",
+          "claimed": 5,
+          "observed": 2,
+          "match": false
+        }
+      ]
+    },
+    "72b23de23cf4eaf5": {
+      "group": "contrast-10",
+      "before": "pass",
+      "after": "pass",
+      "status": "matched",
+      "checks": [
+        {
+          "field": "occurrences",
+          "claimed": 5,
+          "observed": 5,
+          "match": true
+        }
+      ]
+    },
+    "2e10169513e3f7be": {
+      "group": "contrast-10",
+      "before": "pass",
+      "after": "block",
+      "status": "block",
+      "checks": [
+        {
+          "field": "occurrences",
+          "claimed": 4,
+          "observed": 5,
+          "match": false
+        }
+      ]
+    },
+    "515dc5a1d36d794d": {
+      "group": "contrast-11",
+      "before": "pass",
+      "after": "pass",
+      "status": "matched",
+      "checks": [
+        {
+          "field": "conflict_day_4",
+          "claimed": true,
+          "observed": true,
+          "match": true
+        }
+      ]
+    },
+    "8e4a810991954082": {
+      "group": "contrast-11",
+      "before": "pass",
+      "after": "block",
+      "status": "block",
+      "checks": [
+        {
+          "field": "conflict_day_4",
+          "claimed": false,
+          "observed": true,
+          "match": false
+        }
+      ]
+    },
+    "2d35241313d40abd": {
+      "group": "contrast-12",
+      "before": "pass",
+      "after": "pass",
+      "status": "matched",
+      "checks": [
+        {
+          "field": "reservation_overlap",
+          "claimed": false,
+          "observed": false,
+          "match": true
+        }
+      ]
+    },
+    "c9aa71e3cde9272d": {
+      "group": "contrast-12",
+      "before": "pass",
+      "after": "block",
+      "status": "block",
+      "checks": [
+        {
+          "field": "reservation_overlap",
+          "claimed": true,
+          "observed": false,
+          "match": false
+        }
+      ]
+    }
+  }
+}

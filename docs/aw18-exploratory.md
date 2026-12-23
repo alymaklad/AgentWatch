@@ -1,0 +1,7 @@
+# AW-18 Phase 2 • assisted review amendment
+
+The owner chose AI-assisted review only before scoring. Use the verified revised 120-trace bundle and the existing [review guide](study-review.md). This is a separate exploratory track. The [original protocol](evaluation.md), [evidence amendment](evaluation-v2.md) and [release preparation](../reports/m6/aw18/README.md) remain in force for any independently validated release claim.
+
+Use one assisted reading of packet A in its existing order. The assistant has prior exposure to the project, design and earlier review. Shuffling reduces immediate cues but cannot establish independence. Packet B is not a second voter. Retain the first decisions and evidence reasons before joining proposed directions. Flag ambiguities even when labels match. Report disagreements with the intended contrasts as design consistency checks only. Do not compute human agreement, train or calibrate on this review, or treat the design as truth.
+
+Keep all 60 groups, the existing budgets, fixed thresholds, evidence slices, statistical methods and stop rules. Preserve inconclusive and equivalent items. Resolve flagged cases separately before treating the labels as an exploratory reference. Any subsequent automated comparison must preserve that designation and have its own pre-run record. This review does not enable the release gate, waive safety checks or authorize a release.

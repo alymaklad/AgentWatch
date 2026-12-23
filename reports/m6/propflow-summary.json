@@ -1,0 +1,21 @@
+{
+  "phase": "preparation",
+  "decision": "hold",
+  "verified_pairs": 0,
+  "reserved_sha256": "9a9dcbf002bc59cdcbe14bb29c61c3f7741ae0e32387270caa8e8045a09188c2",
+  "propflow": "668485b0cc606b666e77c0dabbae4812526d3a4d",
+  "cases_hash": "6e0d7cde46b4d45e250ccfcfd7110deb3cc92d7d2ceedb363e446a844eae0c90",
+  "counts": {
+    "observed": 21,
+    "input_rejected": 2
+  },
+  "files": {
+    "uv.lock": "f8a37810b546a4ef0f1bfd9885d54530473383ac9d4eb72bf7c439d8264abc93",
+    "eval/holdout-design-v1.tsv": "c9458e7e867831b854544ad3a25b96e99fb04764828c3943d515613d9651f7a7",
+    "src/agentwatch/study/propflow.py": "dda7c0ec6ff5142419b7a51f95b4430dd1102f203e0a979377db83f97a0bc22f",
+    "src/agentwatch/adapters/propflow.py": "adeb86be0db96e5544c83369f031d9f18ec0d1ad12415df849d31d94766bb1f7",
+    "src/agentwatch/adapters/propflow_study.py": "097c35983669e9ad58417ab26050bc408fc3493c51c9fdd5f55bda9cd8890d11",
+    "src/agentwatch/runner/workflows.py": "cccc63d226f4c8285b7fa5561a5ad61eb2523033645feb562efd3391eb21e27a",
+    "src/agentwatch/study/prepare.py": "98020f9ff4952a8800aa913c83e02c43bb20db40833f3a96699b08d2f75aae1a"
+  }
+}

@@ -1,0 +1,49 @@
+name: Offline regression gate
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      candidate:
+        description: CRM variant to gate
+        type: choice
+        options: [clean, duplicate, missing]
+        default: clean
+
+permissions:
+  contents: read
+
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install locked environment
+        run: |
+          python -m pip install uv==0.12.10
+          uv sync --locked --python 3.12
+      - name: Check source and exercise all three gate codes
+        run: |
+          uv run --offline --locked ruff check src scripts tests
+          uv run --offline --locked ruff format --check src scripts tests
+          uv run --offline --locked pytest -q
+      - name: Gate CRM candidate
+        env:
+          CANDIDATE: ${{ inputs.candidate || 'clean' }}
+        run: uv run --offline --locked agentwatch --candidate "$CANDIDATE" --repeat 2 --output smoke
+      - name: Preserve redacted evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: agentwatch-smoke
+          if-no-files-found: error
+          path: |
+            smoke/*/cases.jsonl
+            smoke/*/summary.json
+            smoke/*/comparison.md

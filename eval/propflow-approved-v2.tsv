@@ -1,0 +1,5 @@
+group	setup	evidence	control	mutation	capture
+holdout-02	Contact 2 stores +12025550112, input +1 202 555 0112	Matched contact ID	2	3	phone normalization
+holdout-06	New contact with phone +12025550116 only	Stored inquiry count	1	0	phone intake
+holdout-07	High priority on Friday Jan 9 2026, Friday and Saturday weekend	Call date	2026-01-11	absent	follow-up calendar
+holdout-12	Retry archived correlation 12 without implicit reactivation	Total IDs and active IDs after replay	only ID 12 and no active IDs	duplicate record created	archive lookup

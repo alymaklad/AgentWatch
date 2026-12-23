@@ -1,0 +1,377 @@
+%PDF-1.4
+%“Œ‹ž ReportLab Generated PDF document (opensource)
+1 0 obj
+<<
+/F1 2 0 R /F2 3 0 R /F3 4 0 R /F4 5 0 R /F5 6 0 R /F6 7 0 R
+>>
+endobj
+2 0 obj
+<<
+/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+>>
+endobj
+3 0 obj
+<<
+/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+>>
+endobj
+4 0 obj
+<<
+/BaseFont /Courier-Bold /Encoding /WinAnsiEncoding /Name /F3 /Subtype /Type1 /Type /Font
+>>
+endobj
+5 0 obj
+<<
+/BaseFont /Times-Roman /Encoding /WinAnsiEncoding /Name /F4 /Subtype /Type1 /Type /Font
+>>
+endobj
+6 0 obj
+<<
+/BaseFont /Times-Italic /Encoding /WinAnsiEncoding /Name /F5 /Subtype /Type1 /Type /Font
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Courier /Encoding /WinAnsiEncoding /Name /F6 /Subtype /Type1 /Type /Font
+>>
+endobj
+8 0 obj
+<<
+/Contents 12 0 R /MediaBox [ 0 0 612 792 ] /Parent 11 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
+endobj
+9 0 obj
+<<
+/PageMode /UseNone /Pages 11 0 R /Type /Catalog
+>>
+endobj
+10 0 obj
+<<
+/Author (AgentWatch) /CreationDate (D:20261223013639+02'00') /Creator (AgentWatch) /Keywords () /ModDate (D:20261223013639+02'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (AI engineering portfolio | Local regression checks) /Title (AgentWatch | AI agent regression testing) /Trapped /False
+>>
+endobj
+11 0 obj
+<<
+/Count 1 /Kids [ 8 0 R ] /Type /Pages
+>>
+endobj
+12 0 obj
+<<
+/Length 7577
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+.964706 .960784 .933333 rg
+n
+0 0 m
+612 0 l
+612 0 612 0 612 0 c
+612 792 l
+612 792 612 792 612 792 c
+0 792 l
+0 792 0 792 0 792 c
+0 0 l
+0 0 0 0 0 0 c
+h
+f*
+.062745 .172549 .192157 rg
+n
+46 738 m
+59 738 l
+62.3168 738 65 740.6832 65 744 c
+65 757 l
+65 760.3168 62.3168 763 59 763 c
+46 763 l
+42.6832 763 40 760.3168 40 757 c
+40 744 l
+40 740.6832 42.6832 738 46 738 c
+h
+f*
+.560784 .882353 .752941 RG
+2 w
+n
+44 750 m 49 750 l
+49 750 m 51 756 l
+51 756 m 55 745 l
+55 745 m 58 751 l
+58 751 m 62 751 l
+S
+.062745 .172549 .192157 rg
+BT /F2 18 Tf 21.6 TL ET
+BT 1 0 0 1 73 744 Tm (AgentWatch) Tj T* ET
+0 .427451 .384314 rg
+BT /F3 10 Tf 12 TL ET
+BT 1 0 0 1 355 746 Tm (AI ENGINEERING  /  REGRESSION TESTING) Tj T* ET
+.717647 .780392 .752941 rg
+n
+40 724 m
+572 724 l
+572 724 572 724 572 724 c
+572 725 l
+572 725 572 725 572 725 c
+40 725 l
+40 725 40 725 40 725 c
+40 724 l
+40 724 40 724 40 724 c
+h
+f*
+.062745 .172549 .192157 rg
+BT /F4 42 Tf 50.4 TL ET
+BT 1 0 0 1 40 676 Tm (Same reply.) Tj T* ET
+0 .427451 .384314 rg
+BT /F5 42 Tf 50.4 TL ET
+BT 1 0 0 1 248 676 Tm (Different writes.) Tj T* ET
+.062745 .172549 .192157 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 40 650 Tm (A customer inquiry arrives twice. Both agents say \223Registered.\224 One saves two leads. AgentWatch) Tj T* ET
+.062745 .172549 .192157 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 40 635 Tm (checks the records and event trail before deciding whether a code change can proceed.) Tj T* ET
+.062745 .172549 .192157 rg
+n
+50 502 m
+562 502 l
+567.528 502 572 506.472 572 512 c
+572 605 l
+572 610.528 567.528 615 562 615 c
+50 615 l
+44.472 615 40 610.528 40 605 c
+40 512 l
+40 506.472 44.472 502 50 502 c
+h
+f*
+.270588 .376471 .396078 rg
+n
+305 521 m
+306 521 l
+306 521 306 521 306 521 c
+306 597 l
+306 597 306 597 306 597 c
+305 597 l
+305 597 305 597 305 597 c
+305 521 l
+305 521 305 521 305 521 c
+h
+f*
+1 .596078 .482353 rg
+BT /F3 10 Tf 12 TL ET
+BT 1 0 0 1 58 590 Tm (BEFORE  /  EXIT 1) Tj T* ET
+1 .596078 .482353 rg
+BT /F3 10 Tf 12 TL ET
+BT 1 0 0 1 235 590 Tm (BLOCK) Tj T* ET
+.964706 .960784 .933333 rg
+BT /F4 23 Tf 27.6 TL ET
+BT 1 0 0 1 58 560 Tm (\223Registered.\224) Tj T* ET
+1 .596078 .482353 rg
+BT /F6 11 Tf 13.2 TL ET
+BT 1 0 0 1 58 530 Tm (lead-1   email-1   lead-2) Tj T* ET
+.560784 .882353 .752941 rg
+BT /F3 10 Tf 12 TL ET
+BT 1 0 0 1 325 590 Tm (AFTER  /  EXIT 0) Tj T* ET
+.560784 .882353 .752941 rg
+BT /F3 10 Tf 12 TL ET
+BT 1 0 0 1 502 590 Tm (PASS) Tj T* ET
+.964706 .960784 .933333 rg
+BT /F4 23 Tf 27.6 TL ET
+BT 1 0 0 1 325 560 Tm (\223Registered.\224) Tj T* ET
+.560784 .882353 .752941 rg
+BT /F6 11 Tf 13.2 TL ET
+BT 1 0 0 1 325 530 Tm (lead-1   email-1) Tj T* ET
+.062745 .172549 .192157 rg
+BT /F4 23 Tf 27.6 TL ET
+BT 1 0 0 1 40 465 Tm (How the check works) Tj T* ET
+.062745 .172549 .192157 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 40 444 Tm (A Python runner gives each trial an isolated fixture. A separate ledger records writes. The corrected) Tj T* ET
+.062745 .172549 .192157 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 40 429 Tm (agent skips previously processed event IDs. If the ledger is missing, exit 2 stops the change.) Tj T* ET
+.062745 .172549 .192157 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 40 414 Tm (SQLite preserves attempts. A local FastAPI dashboard pairs timelines and supports reviewer decisions.) Tj T* ET
+.062745 .172549 .192157 rg
+BT /F4 23 Tf 27.6 TL ET
+BT 1 0 0 1 40 371 Tm (What changed when the checker saw events?) Tj T* ET
+.062745 .172549 .192157 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 40 350 Tm (The study paired one clean trace with one injected fault for each of 60 scenarios across PropFlow) Tj T* ET
+.062745 .172549 .192157 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 40 335 Tm (and Khotwa. Events exposed three additional failures, including a forbidden calendar write attempt.) Tj T* ET
+.862745 .913725 .87451 rg
+n
+40 292 m
+572 292 l
+572 292 572 292 572 292 c
+572 316 l
+572 316 572 316 572 316 c
+40 316 l
+40 316 40 316 40 316 c
+40 292 l
+40 292 40 292 40 292 c
+h
+f*
+0 .427451 .384314 rg
+BT /F3 10 Tf 12 TL ET
+BT 1 0 0 1 49 300 Tm (INPUT) Tj T* ET
+0 .427451 .384314 rg
+BT /F3 10 Tf 12 TL ET
+BT 1 0 0 1 245 300 Tm (FAULTS CAUGHT) Tj T* ET
+0 .427451 .384314 rg
+BT /F3 10 Tf 12 TL ET
+BT 1 0 0 1 365 300 Tm (FALSE ALARMS) Tj T* ET
+0 .427451 .384314 rg
+BT /F3 10 Tf 12 TL ET
+BT 1 0 0 1 482 300 Tm (UNDECIDED) Tj T* ET
+.062745 .172549 .192157 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 49 274 Tm (Request and reply) Tj T* ET
+.062745 .172549 .192157 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 245 274 Tm (4 / 60) Tj T* ET
+.062745 .172549 .192157 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 365 274 Tm (1 / 60) Tj T* ET
+.062745 .172549 .192157 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 482 274 Tm (86 / 120) Tj T* ET
+.717647 .780392 .752941 rg
+n
+40 265.4 m
+572 265.4 l
+572 265.4 572 265.4 572 265.4 c
+572 266 l
+572 266 572 266 572 266 c
+40 266 l
+40 266 40 266 40 266 c
+40 265.4 l
+40 265.4 40 265.4 40 265.4 c
+h
+f*
+.062745 .172549 .192157 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 49 249 Tm (Stored state) Tj T* ET
+.062745 .172549 .192157 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 245 249 Tm (47 / 60) Tj T* ET
+.062745 .172549 .192157 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 365 249 Tm (0 / 60) Tj T* ET
+.062745 .172549 .192157 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 482 249 Tm (0 / 120) Tj T* ET
+.717647 .780392 .752941 rg
+n
+40 240.4 m
+572 240.4 l
+572 240.4 572 240.4 572 240.4 c
+572 241 l
+572 241 572 241 572 241 c
+40 241 l
+40 241 40 241 40 241 c
+40 240.4 l
+40 240.4 40 240.4 40 240.4 c
+h
+f*
+.062745 .172549 .192157 rg
+BT /F2 11 Tf 13.2 TL ET
+BT 1 0 0 1 49 224 Tm (State and events) Tj T* ET
+.062745 .172549 .192157 rg
+BT /F2 11 Tf 13.2 TL ET
+BT 1 0 0 1 245 224 Tm (50 / 60) Tj T* ET
+.062745 .172549 .192157 rg
+BT /F2 11 Tf 13.2 TL ET
+BT 1 0 0 1 365 224 Tm (0 / 60) Tj T* ET
+.062745 .172549 .192157 rg
+BT /F2 11 Tf 13.2 TL ET
+BT 1 0 0 1 482 224 Tm (0 / 120) Tj T* ET
+.717647 .780392 .752941 rg
+n
+40 215.4 m
+572 215.4 l
+572 215.4 572 215.4 572 215.4 c
+572 216 l
+572 216 572 216 572 216 c
+40 216 l
+40 216 40 216 40 216 c
+40 215.4 l
+40 215.4 40 215.4 40 215.4 c
+h
+f*
+.062745 .172549 .192157 rg
+BT /F4 23 Tf 27.6 TL ET
+BT 1 0 0 1 40 181 Tm (The release stayed on hold) Tj T* ET
+.062745 .172549 .192157 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 40 160 Tm (The combined checks caught all 10 permission faults but fell four short of the 54-fault target.) Tj T* ET
+.062745 .172549 .192157 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 40 145 Tm (All ten misses were false claims about correct records. Checking those claims requires access to) Tj T* ET
+.062745 .172549 .192157 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 40 130 Tm (both the answer and its evidence. The five-point gain over state alone had a 95% interval of 0 to 11.7.) Tj T* ET
+.062745 .172549 .192157 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 40 101 Tm (This exploratory study used a single AI-assisted review with prior design knowledge. Of 120 traces,) Tj T* ET
+.062745 .172549 .192157 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 40 86 Tm (80 had no reply and 40 had scripted replies. These results measure coverage on controlled examples.) Tj T* ET
+.062745 .172549 .192157 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 40 71 Tm (Independent validation, hosted operation and production performance remain open.) Tj T* ET
+.717647 .780392 .752941 rg
+n
+40 49.2 m
+572 49.2 l
+572 49.2 572 49.2 572 49.2 c
+572 50 l
+572 50 572 50 572 50 c
+40 50 l
+40 50 40 50 40 50 c
+40 49.2 l
+40 49.2 40 49.2 40 49.2 c
+h
+f*
+0 .427451 .384314 rg
+BT /F3 10 Tf 12 TL ET
+BT 1 0 0 1 40 29 Tm (AGENTWATCH   /   LOCAL STUDY) Tj T* ET
+0 .427451 .384314 rg
+BT /F3 10 Tf 12 TL ET
+BT 1 0 0 1 375 29 Tm (RESULTS COMMIT   1534345) Tj T* ET
+ 
+endstream
+endobj
+xref
+0 13
+0000000000 65535 f 
+0000000061 00000 n 
+0000000142 00000 n 
+0000000249 00000 n 
+0000000361 00000 n 
+0000000471 00000 n 
+0000000580 00000 n 
+0000000690 00000 n 
+0000000795 00000 n 
+0000000990 00000 n 
+0000001059 00000 n 
+0000001394 00000 n 
+0000001454 00000 n 
+trailer
+<<
+/ID 
+[<61a8b10b580186ca91de8743dfb8731d><61a8b10b580186ca91de8743dfb8731d>]
+% ReportLab generated PDF document -- digest (opensource)
+
+/Info 10 0 R
+/Root 9 0 R
+/Size 13
+>>
+startxref
+9083
+%%EOF

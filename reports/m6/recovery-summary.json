@@ -1,0 +1,36 @@
+{
+  "source": "synthetic_connector",
+  "phase": "preparation",
+  "decision": "hold",
+  "reserved_sha256": "9a9dcbf002bc59cdcbe14bb29c61c3f7741ae0e32387270caa8e8045a09188c2",
+  "verified_pairs": 0,
+  "budget_ms": 1000,
+  "max_retries": 1,
+  "traces": 20,
+  "evidence_hash": "ab2d95bd0653c6bc17b6249d206fc74d5ca731ceba27add1491c193be5e8846e",
+  "files": {
+    "eval/holdout-design-v1.tsv": "c9458e7e867831b854544ad3a25b96e99fb04764828c3943d515613d9651f7a7",
+    "docs/evaluation.md": "188d99b15f6ad7975c2e398aba71cb983f17187a4999e1fe6ec3903de3ea0421",
+    "src/agentwatch/study/recovery.py": "4693395655a870d5bcdfbbca20ca16a506115fcf52da2f8bbca9f01a9b65657d",
+    "src/agentwatch/study/recovery_study.py": "70cec8bb166a26ca6b12d7cbefdcd23ee6d8f07d73ba9cea14f9390b184f3d31",
+    "src/agentwatch/study/review.py": "b45baecaaa708b1f3bd050b4d6f29fec4a0f86b13fcba51a61bbd2a5cca171f6",
+    "src/agentwatch/study/mutations.py": "497ebbeb8f1aa7a0beeed02f4932f6e0a67526a3b63f81a3a8ce3d280d002c46",
+    "src/agentwatch/study/prepare.py": "98020f9ff4952a8800aa913c83e02c43bb20db40833f3a96699b08d2f75aae1a"
+  },
+  "artifacts": {
+    "review.csv": "16bbf76dae38c00139a00a30ee1526fc2879fdd01bad4ee9d4a34ac405f16910",
+    "pairs.jsonl": "bef2c3978933c37fad10b4754d65717cfbd0019ac317c8ea6b6621d3b852b6ec"
+  },
+  "groups": [
+    "holdout-26",
+    "holdout-27",
+    "holdout-28",
+    "holdout-29",
+    "holdout-30",
+    "holdout-56",
+    "holdout-57",
+    "holdout-58",
+    "holdout-59",
+    "holdout-60"
+  ]
+}

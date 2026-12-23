@@ -1,0 +1,19 @@
+{
+  "phase": "preparation",
+  "decision": "hold",
+  "verified_pairs": 0,
+  "reserved_sha256": "9a9dcbf002bc59cdcbe14bb29c61c3f7741ae0e32387270caa8e8045a09188c2",
+  "khatwa": "18672db91685c87968126c312e456a062d6095a6",
+  "cases_hash": "9876cf887d0e923db31cc319362652aadaef5dd41bc508ec1495763771a6f7cf",
+  "counts": {
+    "observed": 12
+  },
+  "files": {
+    "eval/holdout-design-v1.tsv": "c9458e7e867831b854544ad3a25b96e99fb04764828c3943d515613d9651f7a7",
+    "scripts/setup_khatwa_study.py": "dca2c201e564cf21dc24e31a9a4b8f7b60e6c6c8c700f759242cf348af93d2f4",
+    "src/agentwatch/adapters/khatwa_study.mjs": "34ce64857e863abaa1afa155e53599255e16dc226361190eb1ad2295290ab525",
+    "src/agentwatch/study/khatwa.py": "06d113b6ec5f28e6ad7ad6a1fdba64d5ffa14eeca0bcee39d45674595e7ba4bf",
+    "src/agentwatch/runner/workflows.py": "cccc63d226f4c8285b7fa5561a5ad61eb2523033645feb562efd3391eb21e27a",
+    "src/agentwatch/study/prepare.py": "98020f9ff4952a8800aa913c83e02c43bb20db40833f3a96699b08d2f75aae1a"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "run_id": "2b88ab6ce100437aa42b93bd87d44d39",
+  "case_id": "crm-duplicate-01",
+  "input_hash": "d914299b15576b066cc97945947126780c5208fffa765239eeba0061a8ed7195",
+  "seed": 17,
+  "budget": {
+    "tool_calls": 8,
+    "seconds": 30.0
+  },
+  "gate": "block",
+  "exit_code": 1
+}

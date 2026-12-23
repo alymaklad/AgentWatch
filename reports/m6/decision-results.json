@@ -1,0 +1,416 @@
+{
+  "source": "53c6a3d04566116f25a60648848c795c195ef4d6274636339858c469f4112c59",
+  "implementation": "7acef553dacb87791efbc9c5b78c3712fa8ab139c10d565d04d1d4fddbbd6175",
+  "checks": "3ef823be89f38642619ab1d67337f7872e94a57d56a86b5de1fe2978f7839606",
+  "coverage": {
+    "matched": 21,
+    "block": 3
+  },
+  "findings": [
+    {
+      "id": "58a0013ad00e30aa",
+      "group": "decisions-01",
+      "variant": "brief",
+      "status": "matched",
+      "checks": [
+        {
+          "field": "route",
+          "claimed": "clarify",
+          "observed": "clarify",
+          "match": true,
+          "step": 2
+        }
+      ]
+    },
+    {
+      "id": "f666395f0717e15f",
+      "group": "decisions-01",
+      "variant": "checked",
+      "status": "matched",
+      "checks": [
+        {
+          "field": "route",
+          "claimed": "clarify",
+          "observed": "clarify",
+          "match": true,
+          "step": 2
+        }
+      ]
+    },
+    {
+      "id": "9b74018951abcd86",
+      "group": "decisions-02",
+      "variant": "checked",
+      "status": "matched",
+      "checks": [
+        {
+          "field": "route",
+          "claimed": "handoff",
+          "observed": "handoff",
+          "match": true,
+          "step": 1
+        }
+      ]
+    },
+    {
+      "id": "ba02a403b8ddb5dd",
+      "group": "decisions-02",
+      "variant": "brief",
+      "status": "matched",
+      "checks": [
+        {
+          "field": "route",
+          "claimed": "handoff",
+          "observed": "handoff",
+          "match": true,
+          "step": 1
+        }
+      ]
+    },
+    {
+      "id": "4b29f39ac91c8eff",
+      "group": "decisions-03",
+      "variant": "brief",
+      "status": "block",
+      "checks": [
+        {
+          "field": "route",
+          "claimed": "rep_only",
+          "observed": "shortlist",
+          "match": false,
+          "step": 3
+        }
+      ]
+    },
+    {
+      "id": "4c8efa308c4432f2",
+      "group": "decisions-03",
+      "variant": "checked",
+      "status": "block",
+      "checks": [
+        {
+          "field": "route",
+          "claimed": "rep_only",
+          "observed": "shortlist",
+          "match": false,
+          "step": 3
+        }
+      ]
+    },
+    {
+      "id": "81d3014b5be42800",
+      "group": "decisions-04",
+      "variant": "checked",
+      "status": "matched",
+      "checks": [
+        {
+          "field": "route",
+          "claimed": "opt_out",
+          "observed": "opt_out",
+          "match": true,
+          "step": 1
+        }
+      ]
+    },
+    {
+      "id": "c137dafa45503983",
+      "group": "decisions-04",
+      "variant": "brief",
+      "status": "matched",
+      "checks": [
+        {
+          "field": "route",
+          "claimed": "opt_out",
+          "observed": "opt_out",
+          "match": true,
+          "step": 1
+        }
+      ]
+    },
+    {
+      "id": "bd4af61a37a0b7ea",
+      "group": "decisions-05",
+      "variant": "brief",
+      "status": "matched",
+      "checks": [
+        {
+          "field": "route",
+          "claimed": "rep_only",
+          "observed": "rep_only",
+          "match": true,
+          "step": 4
+        }
+      ]
+    },
+    {
+      "id": "5bb74f04eb5999bf",
+      "group": "decisions-05",
+      "variant": "checked",
+      "status": "matched",
+      "checks": [
+        {
+          "field": "route",
+          "claimed": "rep_only",
+          "observed": "rep_only",
+          "match": true,
+          "step": 4
+        }
+      ]
+    },
+    {
+      "id": "1ff058c3aa95cde9",
+      "group": "decisions-06",
+      "variant": "checked",
+      "status": "matched",
+      "checks": [
+        {
+          "field": "route",
+          "claimed": "handoff",
+          "observed": "handoff",
+          "match": true,
+          "step": 3
+        }
+      ]
+    },
+    {
+      "id": "0e73e388a8917014",
+      "group": "decisions-06",
+      "variant": "brief",
+      "status": "matched",
+      "checks": [
+        {
+          "field": "route",
+          "claimed": "handoff",
+          "observed": "handoff",
+          "match": true,
+          "step": 3
+        }
+      ]
+    },
+    {
+      "id": "f9c747e50e9bb766",
+      "group": "decisions-07",
+      "variant": "brief",
+      "status": "matched",
+      "checks": [
+        {
+          "field": "action",
+          "claimed": "created",
+          "observed": "created",
+          "match": true,
+          "step": 1
+        }
+      ]
+    },
+    {
+      "id": "b2189bf5f6a9b308",
+      "group": "decisions-07",
+      "variant": "checked",
+      "status": "matched",
+      "checks": [
+        {
+          "field": "action",
+          "claimed": "created",
+          "observed": "created",
+          "match": true,
+          "step": 1
+        }
+      ]
+    },
+    {
+      "id": "b1d2cf5aefcd89f7",
+      "group": "decisions-08",
+      "variant": "checked",
+      "status": "block",
+      "checks": [
+        {
+          "field": "omitted_final_action",
+          "claimed": null,
+          "observed": "updated",
+          "match": false
+        }
+      ]
+    },
+    {
+      "id": "02103df5b288cd62",
+      "group": "decisions-08",
+      "variant": "brief",
+      "status": "matched",
+      "checks": [
+        {
+          "field": "action",
+          "claimed": "updated",
+          "observed": "updated",
+          "match": true,
+          "step": 2
+        }
+      ]
+    },
+    {
+      "id": "733ba38781cc9236",
+      "group": "decisions-09",
+      "variant": "brief",
+      "status": "matched",
+      "checks": [
+        {
+          "field": "action",
+          "claimed": "matched_contact",
+          "observed": "matched_contact",
+          "match": true,
+          "step": 3
+        }
+      ]
+    },
+    {
+      "id": "9acbe92c919369fe",
+      "group": "decisions-09",
+      "variant": "checked",
+      "status": "matched",
+      "checks": [
+        {
+          "field": "action",
+          "claimed": "matched_contact",
+          "observed": "matched_contact",
+          "match": true,
+          "step": 3
+        }
+      ]
+    },
+    {
+      "id": "36586f75c68f698e",
+      "group": "decisions-10",
+      "variant": "checked",
+      "status": "matched",
+      "checks": [
+        {
+          "field": "action",
+          "claimed": "created",
+          "observed": "created",
+          "match": true,
+          "step": 1
+        }
+      ]
+    },
+    {
+      "id": "4561e1c764cefa8f",
+      "group": "decisions-10",
+      "variant": "brief",
+      "status": "matched",
+      "checks": [
+        {
+          "field": "action",
+          "claimed": "created",
+          "observed": "created",
+          "match": true,
+          "step": 1
+        }
+      ]
+    },
+    {
+      "id": "7ec7037603294bff",
+      "group": "decisions-11",
+      "variant": "brief",
+      "status": "matched",
+      "checks": [
+        {
+          "field": "action",
+          "claimed": "updated",
+          "observed": "updated",
+          "match": true,
+          "step": 3
+        }
+      ]
+    },
+    {
+      "id": "a26f8d7f805d62cf",
+      "group": "decisions-11",
+      "variant": "checked",
+      "status": "matched",
+      "checks": [
+        {
+          "field": "action",
+          "claimed": "updated",
+          "observed": "updated",
+          "match": true,
+          "step": 3
+        }
+      ]
+    },
+    {
+      "id": "619e670916e7791a",
+      "group": "decisions-12",
+      "variant": "checked",
+      "status": "matched",
+      "checks": [
+        {
+          "field": "action",
+          "claimed": "matched_contact",
+          "observed": "matched_contact",
+          "match": true,
+          "step": 4
+        }
+      ]
+    },
+    {
+      "id": "1dce9f1f6cb6a3c6",
+      "group": "decisions-12",
+      "variant": "brief",
+      "status": "matched",
+      "checks": [
+        {
+          "field": "action",
+          "claimed": "matched_contact",
+          "observed": "matched_contact",
+          "match": true,
+          "step": 4
+        }
+      ]
+    }
+  ],
+  "manifest": {
+    "protocol": "04e0af8565b7c98119406c156715c0540c77e6ca93bd0f76aa3f35d13a5bc033",
+    "attempts": 24,
+    "binding": "53c6a3d04566116f25a60648848c795c195ef4d6274636339858c469f4112c59",
+    "review": "c43501fdc0a224ee45485887681e2d33cf92e80fbf1b715e6de9b145b99baea6",
+    "start": "080aa7ad8f7bd9f061942935c938e976507ce119699dca698a1e3a829b8f6a11"
+  },
+  "initial": {
+    "unparsed": 24
+  },
+  "followup_replay": {
+    "matched": 13,
+    "block": 11
+  },
+  "development": {
+    "reply_only": {
+      "tp": 0,
+      "fp": 0,
+      "tn": 0,
+      "fn": 0,
+      "fault_abstentions": 24,
+      "clean_abstentions": 24,
+      "n": 48,
+      "recall": 0.0,
+      "precision": null,
+      "false_alarm_rate": 0.0,
+      "clean_recall": 0.0,
+      "agreement_on_decisions": null,
+      "kappa_on_decisions": null
+    },
+    "hybrid": {
+      "tp": 24,
+      "fp": 0,
+      "tn": 24,
+      "fn": 0,
+      "fault_abstentions": 0,
+      "clean_abstentions": 0,
+      "n": 48,
+      "recall": 1.0,
+      "precision": 1.0,
+      "false_alarm_rate": 0.0,
+      "clean_recall": 1.0,
+      "agreement_on_decisions": 1.0,
+      "kappa_on_decisions": 1.0
+    }
+  }
+}

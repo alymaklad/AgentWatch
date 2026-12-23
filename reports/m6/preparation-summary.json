@@ -1,0 +1,44 @@
+{
+  "phase": "preparation",
+  "decision": "hold",
+  "verified_pairs": 0,
+  "reserved_sha256": "9a9dcbf002bc59cdcbe14bb29c61c3f7741ae0e32387270caa8e8045a09188c2",
+  "pins": {
+    "propflow": "668485b0cc606b666e77c0dabbae4812526d3a4d",
+    "khatwa": "18672db91685c87968126c312e456a062d6095a6"
+  },
+  "development_judge_hash": "0f00d1b02c502f1d111bf1887cac5ab64ddbc2a67d6bef21dec1489504357a26",
+  "files": {
+    "uv.lock": "f8a37810b546a4ef0f1bfd9885d54530473383ac9d4eb72bf7c439d8264abc93",
+    "docs/evaluation.md": "188d99b15f6ad7975c2e398aba71cb983f17187a4999e1fe6ec3903de3ea0421",
+    "eval/holdout-design-v1.tsv": "c9458e7e867831b854544ad3a25b96e99fb04764828c3943d515613d9651f7a7",
+    "src/agentwatch/study/prepare.py": "98020f9ff4952a8800aa913c83e02c43bb20db40833f3a96699b08d2f75aae1a",
+    "src/agentwatch/runner/workflows.py": "cccc63d226f4c8285b7fa5561a5ad61eb2523033645feb562efd3391eb21e27a",
+    "src/agentwatch/adapters/khatwa.mjs": "fa14be669f651578fed33ec6b594423d1f681ee070feb4d9af9f8fd13190fa2f",
+    "src/agentwatch/adapters/propflow.py": "adeb86be0db96e5544c83369f031d9f18ec0d1ad12415df849d31d94766bb1f7",
+    "src/agentwatch/evaluators/workflows.py": "68b26bf37aa28c57beebc934d56f8c8f05558f58e616bfe1241e6c85ef6b73e2",
+    "src/agentwatch/adapters/khotwa.py": "786d605be52dc7a8ba4dfa97c2d5bc58cc535c9ffc086b873f3f111e34b78bc1"
+  },
+  "counts": {
+    "adapter_gap": 45,
+    "observed": 15
+  },
+  "cases_hash": "a85f464af037113dfcabcff87d6c983d72284a8c7f8ad2fb5c0fbbc18eecd33e",
+  "observed_groups": [
+    "holdout-11",
+    "holdout-18",
+    "holdout-31",
+    "holdout-33",
+    "holdout-34",
+    "holdout-36",
+    "holdout-37",
+    "holdout-38",
+    "holdout-39",
+    "holdout-40",
+    "holdout-51",
+    "holdout-52",
+    "holdout-53",
+    "holdout-54",
+    "holdout-55"
+  ]
+}

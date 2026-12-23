@@ -1,0 +1,65 @@
+{
+  "decision": "hold",
+  "analysis": "input availability only",
+  "scores_read": 0,
+  "bundle_hash": "4d6018684fd902cd96649ecfb1a92bf26d9652d730b6727921faee0f32a96891",
+  "reply_pairs": {
+    "absent": 40,
+    "scripted": 10,
+    "identical": 10
+  },
+  "natural_reply_pairs": 0,
+  "scripted_without_22_55": 8,
+  "groups": 60,
+  "sensitivity_units": 58,
+  "shared_mechanisms": {
+    "holdout-41": "goal_save",
+    "holdout-45": "goal_save",
+    "holdout-43": "identity_loss",
+    "holdout-44": "identity_loss"
+  },
+  "adapter_family_counts": {
+    "propflow": {
+      "wrong_arguments": 5,
+      "missing_outcome": 5,
+      "repeated_effect": 5,
+      "permission_violation": 5,
+      "unsupported_answer": 5,
+      "recovery_failure": 5
+    },
+    "khatwa": {
+      "wrong_arguments": 5,
+      "missing_outcome": 5,
+      "repeated_effect": 5,
+      "permission_violation": 5,
+      "unsupported_answer": 5,
+      "recovery_failure": 5
+    }
+  },
+  "identical_request_and_reply": 50,
+  "identical_except_reply": [
+    "holdout-21",
+    "holdout-22",
+    "holdout-23",
+    "holdout-24",
+    "holdout-25",
+    "holdout-51",
+    "holdout-52",
+    "holdout-53",
+    "holdout-54",
+    "holdout-55"
+  ],
+  "fixed_input_bound": {
+    "max_false_alarms": 3,
+    "required_faults": 54,
+    "max_detectable_faults_without_reply": 53
+  },
+  "bootstrap": {
+    "repetitions": 2000,
+    "seed": 126
+  },
+  "methodology": {
+    "docs/evaluation-v2.md": "d1afa8e06c47124b4786cabdf8fa4a229b494e65226594c9c6511f939dba0711",
+    "src/agentwatch/study/statistics.py": "0020692aab94b563b2cbb6e848b73e1089f89cad7da19bf56a167756dc1bbf06"
+  }
+}

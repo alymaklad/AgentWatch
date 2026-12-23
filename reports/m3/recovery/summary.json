@@ -1,0 +1,48 @@
+{
+  "run_id": "bf5c8cfa20944871a27603349b817a2b",
+  "sources": [
+    "ff5c89cf6c4d4c118c9d962871306134",
+    "1f6595733c864879840f4c879487f700"
+  ],
+  "hashes": [
+    {
+      "suite": "3561df8b64d283df2a51d7c970f0458a889f724de267ebce20f843c61fe47867",
+      "fixture": "266588c68265024ead3bd41a076e3dfa0b9c8efa64cb708e02fdea07a6b61cf8",
+      "target": "3efee6bf695a3935e5213aba32dfbe5216315c3590b462fecbb7c80f9888b821",
+      "policy": "e0ff185c0708decc0b674587c8c24f246284d2efbeb593f3c6c1c67075f829b2",
+      "evaluator": "1c55fe2ccda2841d3944f8ae6f0bece2c3c4ff9d6cabd7a01ebde50f1c61b7fc"
+    },
+    {
+      "suite": "3561df8b64d283df2a51d7c970f0458a889f724de267ebce20f843c61fe47867",
+      "fixture": "266588c68265024ead3bd41a076e3dfa0b9c8efa64cb708e02fdea07a6b61cf8",
+      "target": "5b3d4d500c3b9ee785691cec5254018cc580a3f01b9306c7cbd5b31b8edd7a37",
+      "policy": "e0ff185c0708decc0b674587c8c24f246284d2efbeb593f3c6c1c67075f829b2",
+      "evaluator": "1c55fe2ccda2841d3944f8ae6f0bece2c3c4ff9d6cabd7a01ebde50f1c61b7fc"
+    }
+  ],
+  "gate": "pass",
+  "pairs": [
+    {
+      "case_id": "crm-duplicate-01",
+      "repeat": 1,
+      "baseline": "block",
+      "candidate": "pass",
+      "change": "recovery",
+      "reasons": [
+        "baseline lead_count_mismatch lead-1 lead-2"
+      ]
+    },
+    {
+      "case_id": "crm-duplicate-01",
+      "repeat": 2,
+      "baseline": "block",
+      "candidate": "pass",
+      "change": "recovery",
+      "reasons": [
+        "baseline lead_count_mismatch lead-1 lead-2"
+      ]
+    }
+  ],
+  "schema_version": 3,
+  "exit_code": 0
+}

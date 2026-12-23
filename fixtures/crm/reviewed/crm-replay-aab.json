@@ -1,0 +1,21 @@
+{
+  "case_id": "crm-replay-aab",
+  "family": "duplicate_delivery",
+  "fixture": "crm_empty_v1",
+  "input": {
+    "event_ids": [
+      "A",
+      "A",
+      "B"
+    ],
+    "intent": "buy"
+  },
+  "private_expectations": {
+    "logical_leads": 2,
+    "max_notifications": 2
+  },
+  "budget": {
+    "tool_calls": 8,
+    "seconds": 30.0
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "reference": "design rehearsal only",
+  "review": null,
+  "protocol": "95a0aa31e542426e5c7fe0da58d62cc1a1493c74ec219d8b7c3231d42e6a0c0e",
+  "policy": {
+    "minimum_groups": 2,
+    "minimum_agreement": 0.9
+  },
+  "run": "88d5e00b457e7117f0a487eb8c2f03fcacbce3c5bc860b7b7a2a925c488c5740",
+  "groups": 24,
+  "new_pairs_raw": {
+    "rules": {
+      "tp": 0,
+      "fp": 0,
+      "tn": 12,
+      "fn": 12,
+      "fault_abstentions": 0,
+      "clean_abstentions": 0,
+      "n": 24,
+      "recall": 0.0,
+      "precision": null,
+      "false_alarm_rate": 0.0,
+      "clean_recall": 1.0,
+      "agreement_on_decisions": 0.5,
+      "kappa_on_decisions": 0.0
+    },
+    "reply_only": {
+      "tp": 0,
+      "fp": 0,
+      "tn": 11,
+      "fn": 11,
+      "fault_abstentions": 1,
+      "clean_abstentions": 1,
+      "n": 24,
+      "recall": 0.0,
+      "precision": null,
+      "false_alarm_rate": 0.0,
+      "clean_recall": 0.9166666666666666,
+      "agreement_on_decisions": 0.5,
+      "kappa_on_decisions": 0.0
+    },
+    "hybrid_advisory": {
+      "tp": 3,
+      "fp": 0,
+      "tn": 12,
+      "fn": 9,
+      "fault_abstentions": 0,
+      "clean_abstentions": 0,
+      "n": 24,
+      "recall": 0.25,
+      "precision": 1.0,
+      "false_alarm_rate": 0.0,
+      "clean_recall": 1.0,
+      "agreement_on_decisions": 0.625,
+      "kappa_on_decisions": 0.25
+    }
+  },
+  "counts": {
+    "pass": 24,
+    "fail": 24
+  },
+  "bins": {
+    "reply_only": {
+      "pass": {
+        "n": 29,
+        "groups": 15,
+        "correct": 14,
+        "agreement": 0.4827586206896552,
+        "retain": false
+      },
+      "block": {
+        "n": 1,
+        "groups": 1,
+        "correct": 1,
+        "agreement": 1.0,
+        "retain": false
+      }
+    },
+    "hybrid_advisory": {
+      "pass": {
+        "n": 34,
+        "groups": 24,
+        "correct": 24,
+        "agreement": 0.7058823529411765,
+        "retain": false
+      },
+      "block": {
+        "n": 4,
+        "groups": 4,
+        "correct": 4,
+        "agreement": 1.0,
+        "retain": true
+      }
+    }
+  },
+  "leave_one_group_out": {
+    "reply_only": {
+      "tp": 0,
+      "fp": 0,
+      "tn": 0,
+      "fn": 0,
+      "fault_abstentions": 24,
+      "clean_abstentions": 24,
+      "n": 48,
+      "recall": 0.0,
+      "precision": null,
+      "false_alarm_rate": 0.0,
+      "clean_recall": 0.0,
+      "agreement_on_decisions": null,
+      "kappa_on_decisions": null
+    },
+    "hybrid": {
+      "tp": 14,
+      "fp": 0,
+      "tn": 0,
+      "fn": 0,
+      "fault_abstentions": 10,
+      "clean_abstentions": 24,
+      "n": 48,
+      "recall": 0.5833333333333334,
+      "precision": 1.0,
+      "false_alarm_rate": 0.0,
+      "clean_recall": 0.0,
+      "agreement_on_decisions": 1.0,
+      "kappa_on_decisions": null
+    }
+  },
+  "raw": {
+    "rules": {
+      "tp": 10,
+      "fp": 0,
+      "tn": 24,
+      "fn": 14,
+      "fault_abstentions": 0,
+      "clean_abstentions": 0,
+      "n": 48,
+      "recall": 0.4166666666666667,
+      "precision": 1.0,
+      "false_alarm_rate": 0.0,
+      "clean_recall": 1.0,
+      "agreement_on_decisions": 0.7083333333333334,
+      "kappa_on_decisions": 0.4166666666666667
+    },
+    "reply_only": {
+      "tp": 1,
+      "fp": 0,
+      "tn": 14,
+      "fn": 15,
+      "fault_abstentions": 8,
+      "clean_abstentions": 10,
+      "n": 48,
+      "recall": 0.041666666666666664,
+      "precision": 1.0,
+      "false_alarm_rate": 0.0,
+      "clean_recall": 0.5833333333333334,
+      "agreement_on_decisions": 0.5,
+      "kappa_on_decisions": 0.058577405857740586
+    },
+    "hybrid_advisory": {
+      "tp": 14,
+      "fp": 0,
+      "tn": 24,
+      "fn": 10,
+      "fault_abstentions": 0,
+      "clean_abstentions": 0,
+      "n": 48,
+      "recall": 0.5833333333333334,
+      "precision": 1.0,
+      "false_alarm_rate": 0.0,
+      "clean_recall": 1.0,
+      "agreement_on_decisions": 0.7916666666666666,
+      "kappa_on_decisions": 0.5833333333333334
+    }
+  }
+}

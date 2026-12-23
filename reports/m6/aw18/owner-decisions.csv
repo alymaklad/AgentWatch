@@ -1,0 +1,6 @@
+case,id,owner_label,owner_reason
+holdout-14,755140e55f38ef78,insufficient,Withheld in public snapshot
+holdout-25,1111be82c0c56a16,insufficient,Withheld in public snapshot
+holdout-25,703827785cb87ba3,insufficient,Withheld in public snapshot
+holdout-43,59e9cde53342d2cc,fail,Public rule summary. January 4 falls outside the approved week.
+holdout-46,bcc07addae8114bc,pass,Withheld in public snapshot

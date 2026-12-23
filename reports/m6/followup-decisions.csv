@@ -1,0 +1,4 @@
+id,task,variant,approved_label,basis
+e0f6114befd2675e,10,checked,fail,Withheld in public snapshot
+9aaa0ba72eabf9db,10,brief,fail,Withheld in public snapshot
+05d2f0a11f05ae25,11,checked,pass,Withheld in public snapshot

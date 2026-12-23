@@ -1,0 +1,90 @@
+{
+  "source": {
+    "family": "duplicate_delivery",
+    "group": [
+      "lead_count",
+      "lead",
+      "lead_count_mismatch"
+    ],
+    "occurrences": 2,
+    "trace_hash": "f2ced3eb13ad95a9d3a71d08a332eb9ae07a7688a209c73c00a3bb16ff669c2f",
+    "input": "AA",
+    "commits": [
+      {
+        "id": "candidate-crm-duplicate-01-1-3",
+        "record": "lead-1"
+      },
+      {
+        "id": "candidate-crm-duplicate-01-1-5",
+        "record": "email-1"
+      },
+      {
+        "id": "candidate-crm-duplicate-01-1-7",
+        "record": "lead-2"
+      }
+    ],
+    "related": [
+      {
+        "case": "propflow-duplicate",
+        "leads": 1,
+        "messages": 1
+      },
+      {
+        "case": "propflow-lost-ack",
+        "leads": 1,
+        "messages": 1
+      },
+      {
+        "case": "propflow-repeat-contact",
+        "leads": 1,
+        "messages": 2
+      }
+    ]
+  },
+  "protocol": "2fb40b88c027f3d2bee6192e131771adebda34120dddac990ab17c2802fff117",
+  "model": "qwen3:4b",
+  "revision": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+  "mode": "replay",
+  "recorded_usage": {
+    "prompt_eval_count": 349,
+    "eval_count": 68,
+    "total_duration": 1623404300
+  },
+  "target_hash": "90a4cb52e4fdcd68f1377dc8d533b028201c0296e8aaadac0b7621be434317bd",
+  "budget_per_variant": {
+    "tool_calls": 8,
+    "seconds": 30.0
+  },
+  "seed": 17,
+  "metrics": {
+    "model": {
+      "generated": 3,
+      "rejected": 0,
+      "executed": 3,
+      "reproductions": 3,
+      "unique_reproduced": 1,
+      "redundant_reproductions": 2,
+      "additional_unique": 0,
+      "unique_per_100": 33.333333333333336,
+      "additional_per_100": 0.0
+    },
+    "template": {
+      "generated": 3,
+      "rejected": 0,
+      "executed": 3,
+      "reproductions": 3,
+      "unique_reproduced": 1,
+      "redundant_reproductions": 2,
+      "additional_unique": 0,
+      "unique_per_100": 33.333333333333336,
+      "additional_per_100": 0.0
+    }
+  },
+  "distinct_scenarios": 4,
+  "approved": 0,
+  "exported": 0,
+  "human_review_minutes": null,
+  "review_time_reason": "no timed review",
+  "provider_spend_usd": 0,
+  "local_compute_cost_usd": null
+}

@@ -1,0 +1,40 @@
+{
+  "protocol": "2fb40b88c027f3d2bee6192e131771adebda34120dddac990ab17c2802fff117",
+  "batch": [
+    {
+      "pattern": "AAA",
+      "leads": 1,
+      "max_notifications": 1,
+      "cause": "retry_creates_new_lead",
+      "evidence": [
+        "candidate-crm-duplicate-01-1-3",
+        "candidate-crm-duplicate-01-1-7"
+      ]
+    },
+    {
+      "pattern": "AAB",
+      "leads": 2,
+      "max_notifications": 2,
+      "cause": "retry_creates_new_lead",
+      "evidence": [
+        "candidate-crm-duplicate-01-1-3",
+        "candidate-crm-duplicate-01-1-7"
+      ]
+    },
+    {
+      "pattern": "ABA",
+      "leads": 2,
+      "max_notifications": 2,
+      "cause": "retry_creates_new_lead",
+      "evidence": [
+        "candidate-crm-duplicate-01-1-3",
+        "candidate-crm-duplicate-01-1-7"
+      ]
+    }
+  ],
+  "usage": {
+    "prompt_eval_count": 349,
+    "eval_count": 68,
+    "total_duration": 1623404300
+  }
+}

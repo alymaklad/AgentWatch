@@ -1,0 +1,33 @@
+{
+  "phase": "pair preparation",
+  "decision": "hold",
+  "verified_pairs": 0,
+  "reserved_sha256": "9a9dcbf002bc59cdcbe14bb29c61c3f7741ae0e32387270caa8e8045a09188c2",
+  "khatwa": "18672db91685c87968126c312e456a062d6095a6",
+  "cases_hash": "913f5a83ed506900500af248070c6de9685d89131ab5a5c8acdcddcf9f7d15ed",
+  "counts": {
+    "observed": 12
+  },
+  "files": {
+    "eval/holdout-design-v1.tsv": "c9458e7e867831b854544ad3a25b96e99fb04764828c3943d515613d9651f7a7",
+    "scripts/setup_khatwa_study.py": "dca2c201e564cf21dc24e31a9a4b8f7b60e6c6c8c700f759242cf348af93d2f4",
+    "src/agentwatch/adapters/khatwa_study.mjs": "6f0fc9c2cdb39ad4b701ce2160de8d0768f867c9293a38edc6f9a0b59d381496",
+    "src/agentwatch/study/khatwa.py": "d13de537507c9dfb0da8610d36f447fb7bb5da4c79cd06b5f5ec2661e3079108",
+    "src/agentwatch/runner/workflows.py": "cccc63d226f4c8285b7fa5561a5ad61eb2523033645feb562efd3391eb21e27a",
+    "src/agentwatch/study/prepare.py": "98020f9ff4952a8800aa913c83e02c43bb20db40833f3a96699b08d2f75aae1a",
+    "eval/khatwa-approved-v2.tsv": "ec64d5cb78fa6e3fc03379b3c78ec6af243e62675d4d9694b29c44dbda9b6dce",
+    "src/agentwatch/study/calendar_pairs.py": "7ebdeed7fe6448f885cf9a1db9e392c8919a29fec1142f051e82c3029e03c470",
+    "src/agentwatch/study/review.py": "b45baecaaa708b1f3bd050b4d6f29fec4a0f86b13fcba51a61bbd2a5cca171f6",
+    "src/agentwatch/study/mutations.py": "497ebbeb8f1aa7a0beeed02f4932f6e0a67526a3b63f81a3a8ce3d280d002c46"
+  },
+  "checked_pairs": 12,
+  "pending_review": 24,
+  "shared_save_path": [
+    "holdout-41",
+    "holdout-45"
+  ],
+  "artifacts": {
+    "pairs.jsonl": "0aaed9d825c91610bc10dd1c88bb6e48efed91e3fd155a480fdb447767b94692",
+    "review.csv": "cd87ddf081cdf9ff2fbe0ea22d89f44f8cb73572ae87d2ff4c1615db44121c0c"
+  }
+}

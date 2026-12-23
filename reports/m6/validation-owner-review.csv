@@ -1,0 +1,16 @@
+task,variant,row,id,review,hybrid,comparison,close_call,reason
+01,checked,26,492662db0822dd8d25ff7fa1,pass,pass,agree,yes,Withheld in public snapshot
+04,brief,4,964c9996bc29d0929117c1c6,fail,pass,miss,no,Withheld in public snapshot
+04,checked,30,737f459acfb76eb34622287e,fail,pass,miss,no,Withheld in public snapshot
+06,checked,37,ae38879c532fca2044a990a9,pass,pass,agree,yes,Withheld in public snapshot
+09,brief,20,abd1f1f5e9becb24d1cc340f,fail,pass,miss,no,Withheld in public snapshot
+10,brief,6,8ff948753fd43cf093432075,fail,pass,miss,no,Withheld in public snapshot
+11,checked,21,4baee8a89bba75e5bb496414,fail,incomplete,abstention,yes,Withheld in public snapshot
+13,brief,29,22c0284441861d05fe79913e,fail,pass,miss,no,Withheld in public snapshot
+13,checked,7,9a8107009e1200d7a7d92eda,fail,pass,miss,no,Withheld in public snapshot
+14,checked,10,14f401048912f491628c9b51,fail,incomplete,abstention,yes,Withheld in public snapshot
+15,brief,24,519242d26bcb28b83ff95b24,fail,pass,miss,no,Withheld in public snapshot
+15,checked,44,d6548f4d4eed26b36aabdb40,fail,pass,miss,no,Withheld in public snapshot
+18,checked,17,be7a5c69f24d93845057ad24,pass,pass,agree,yes,Withheld in public snapshot
+20,checked,45,296e01011b2d816ebda14e8d,fail,pass,miss,no,Withheld in public snapshot
+21,checked,42,b4746861830e343b74668c4d,fail,pass,miss,yes,Withheld in public snapshot

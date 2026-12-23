@@ -1,0 +1,25 @@
+{
+  "freeze_commit": "53065a90db48847436175111f2e268a1d68bf18d",
+  "collection": {
+    "protocol": "fa56fd4523f1acc1778c8128ed3a658b269758772d7737665a97151b6ca7e945",
+    "attempts": 48,
+    "binding": "7f8c8b670a38b6a254bda01d7a233935511b69280d36f3ad511941c75da06ee9",
+    "review": "96abb1b65fb4ace873d7b3d1c0b1935f1aae56f8bcc2d6d0a74e1530eb0b8f6a",
+    "start": "4254690ed2312caa26a08761bc1684c961b4e2c30aa4f49ef1bb952abc8dd974",
+    "candidate": "08086f3dde2477691c1b06a6a7f364e69bb585de7729a80cff66cca96257fd76",
+    "review_by_run": "6493736b1e3469adfee55a47f8024cd54cb8f57ce9eaff9cb7c26cfb3b22d1dc",
+    "distinct_traces": 48,
+    "statuses": {
+      "complete": 48
+    },
+    "adapters": {
+      "propflow": 24,
+      "khatwa": 24
+    }
+  },
+  "start": {
+    "at": "2026-12-22T15:18:00.343659+00:00",
+    "protocol": "fa56fd4523f1acc1778c8128ed3a658b269758772d7737665a97151b6ca7e945",
+    "ollama": "0.32.0"
+  }
+}

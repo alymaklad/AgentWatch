@@ -1,0 +1,14 @@
+{
+  "run_id": "fb8d0b07e7654949a4be2edff67a8ea3",
+  "gate": "pass",
+  "exit_code": 0,
+  "revisions": {
+    "propflow": "668485b0cc606b666e77c0dabbae4812526d3a4d",
+    "khatwa": "18672db91685c87968126c312e456a062d6095a6"
+  },
+  "counts": {
+    "pass": 12,
+    "block": 0,
+    "incomplete": 0
+  }
+}

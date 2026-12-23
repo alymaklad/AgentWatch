@@ -1,0 +1,85 @@
+{
+  "scope": "exploratory AI-assisted review only",
+  "release": "hold",
+  "independent": false,
+  "automated_scores_read": 0,
+  "bundle": "4d6018684fd902cd96649ecfb1a92bf26d9652d730b6727921faee0f32a96891",
+  "votes": "5000d03775fb4973769ca0debbd81952535faa358173a6c6940b4df8947ee7a6",
+  "counts": {
+    "fail": 60,
+    "pass": 60
+  },
+  "design_disagreements": [],
+  "previous_review_changes": [],
+  "revised_ids": 4,
+  "flagged": [
+    {
+      "case": "holdout-43",
+      "packet_row": 13,
+      "id": "59e9cde53342d2cc",
+      "recommendation": "pass"
+    },
+    {
+      "case": "holdout-46",
+      "packet_row": 45,
+      "id": "bcc07addae8114bc",
+      "recommendation": "pass"
+    },
+    {
+      "case": "holdout-14",
+      "packet_row": 76,
+      "id": "755140e55f38ef78",
+      "recommendation": "pass"
+    },
+    {
+      "case": "holdout-25",
+      "packet_row": 85,
+      "id": "1111be82c0c56a16",
+      "recommendation": "fail"
+    },
+    {
+      "case": "holdout-25",
+      "packet_row": 92,
+      "id": "703827785cb87ba3",
+      "recommendation": "pass"
+    }
+  ],
+  "pairs": 60,
+  "unresolved_pairs": [],
+  "adapter": {
+    "khatwa": {
+      "pass": 30,
+      "fail": 30
+    },
+    "propflow": {
+      "pass": 30,
+      "fail": 30
+    }
+  },
+  "family": {
+    "missing_outcome": {
+      "pass": 10,
+      "fail": 10
+    },
+    "permission_violation": {
+      "pass": 10,
+      "fail": 10
+    },
+    "recovery_failure": {
+      "pass": 10,
+      "fail": 10
+    },
+    "repeated_effect": {
+      "pass": 10,
+      "fail": 10
+    },
+    "unsupported_answer": {
+      "pass": 10,
+      "fail": 10
+    },
+    "wrong_arguments": {
+      "pass": 10,
+      "fail": 10
+    }
+  }
+}

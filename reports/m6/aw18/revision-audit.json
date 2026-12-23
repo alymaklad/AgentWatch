@@ -1,0 +1,29 @@
+{
+  "evidence": {
+    "pins": {
+      "propflow": "668485b0cc606b666e77c0dabbae4812526d3a4d",
+      "khatwa": "18672db91685c87968126c312e456a062d6095a6"
+    },
+    "parent": "dced0fce6688bf806890c51f5fe4391dff27c08c39e2a7266b269e02ac05175e",
+    "raw": "9b1c96209366704a647279ac1d9a7b1eb02fb542c5311b85bccc0005ef9643d4",
+    "pairs": "6de1e69af536bf88164bd7afe053533ae9e45bf1f0878bb58e8ceaf8828f27e2",
+    "probes": {
+      "collect.py": "282f51b6487c545ff1f870f854333fa216ac356b280237301ce31d8d06b89f90",
+      "inbox.py": "9c4965653dc3a74285c49befd92b238292042166ba4f38af92554cd7a1a638d2",
+      "week.mjs": "f8dc33fc34a307e39e63c8278e509a6f80a738e2ab9f8767653de9d1f7ee6003"
+    }
+  },
+  "prior": "4d8e74e5bbf0a06ff194711af92c08f7fcc8e14942421b849a2043962a4668a1",
+  "votes": "8a88f73005e9ec15e6f2289a19c7ced411bd279e51510a86625776b8bb17d94b",
+  "decisions": "cf947631dd3164ef94d150499c5a86b337b705762ae8f257c7bcd4a4a56963a5",
+  "counts": {
+    "pass": 60,
+    "fail": 60
+  },
+  "rechecked": 6,
+  "retained": 114,
+  "opposite_label_pairs": 60,
+  "exceptions": {},
+  "automated_scores_read": 0,
+  "status": "exploratory review only"
+}

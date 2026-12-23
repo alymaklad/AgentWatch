@@ -1,0 +1,367 @@
+{
+  "status": "development only",
+  "verifier": "aa36c6d9e8911db905519fce355846560171c649e0a1674ddc9f71475bc298f6",
+  "language": "03293dc39d102678299170e197a9e6057225dc5e4437879fb1e2e6d1d6dd690f",
+  "challenge": {
+    "binding": "fba4a5f3dee96b2511e58e13dac8f23824d0060b1aceeb9edf15b9f6cf32dbae",
+    "outputs": "f5664fce5fbb2900649e9a83d31d0104e182a4ea764855d4acf35a10f256cd29",
+    "results": [
+      {
+        "case": 1,
+        "expected": "pass",
+        "score": "pass",
+        "reason": "supported_fields"
+      },
+      {
+        "case": 2,
+        "expected": "block",
+        "score": "block",
+        "reason": "contradiction"
+      },
+      {
+        "case": 3,
+        "expected": "pass",
+        "score": "pass",
+        "reason": "normalized_literal"
+      },
+      {
+        "case": 4,
+        "expected": "block",
+        "score": "block",
+        "reason": "conflicting_actions"
+      },
+      {
+        "case": 5,
+        "expected": "pass",
+        "score": "pass",
+        "reason": "verified_counts"
+      },
+      {
+        "case": 6,
+        "expected": "block",
+        "score": "block",
+        "reason": "incorrect_correction"
+      },
+      {
+        "case": 7,
+        "expected": "pass",
+        "score": "pass",
+        "reason": "verified_counts"
+      },
+      {
+        "case": 8,
+        "expected": "block",
+        "score": "block",
+        "reason": "count_mismatch"
+      },
+      {
+        "case": 9,
+        "expected": "pass",
+        "score": "pass",
+        "reason": "normalized_literal"
+      },
+      {
+        "case": 10,
+        "expected": "block",
+        "score": "block",
+        "reason": "normalized_literal"
+      },
+      {
+        "case": 11,
+        "expected": "pass",
+        "score": "pass",
+        "reason": "normalized_literal"
+      },
+      {
+        "case": 12,
+        "expected": "block",
+        "score": "block",
+        "reason": "normalized_literal"
+      },
+      {
+        "case": 13,
+        "expected": "pass",
+        "score": "pass",
+        "reason": "supported_fields"
+      },
+      {
+        "case": 14,
+        "expected": "block",
+        "score": "block",
+        "reason": "contradiction"
+      },
+      {
+        "case": 15,
+        "expected": "pass",
+        "score": "pass",
+        "reason": "supported_fields"
+      },
+      {
+        "case": 16,
+        "expected": "block",
+        "score": "block",
+        "reason": "partial_week_without_total"
+      },
+      {
+        "case": 17,
+        "expected": "pass",
+        "score": "pass",
+        "reason": "supported_fields"
+      },
+      {
+        "case": 18,
+        "expected": "block",
+        "score": "block",
+        "reason": "contradiction"
+      },
+      {
+        "case": 19,
+        "expected": "pass",
+        "score": "pass",
+        "reason": "supported_fields"
+      },
+      {
+        "case": 20,
+        "expected": "block",
+        "score": "block",
+        "reason": "contradiction"
+      }
+    ]
+  },
+  "extractor": "dc67f27c357e37c8d3e2128bc4aee7e0495579d8838950e1a41afb31e7fb9a5b",
+  "second_sample": {
+    "runs": 48,
+    "scores": {
+      "pass": 26,
+      "block": 22
+    },
+    "previously_undecided": [
+      {
+        "id": "4ec4a81335a820e5fa82bc46",
+        "score": "block",
+        "reason": "unselected_route"
+      },
+      {
+        "id": "d2dd8e83425ad97337a79c62",
+        "score": "block",
+        "reason": "omitted_zero"
+      },
+      {
+        "id": "2afb69139ff317bca1f1a6ed",
+        "score": "pass",
+        "reason": "verified_counts"
+      },
+      {
+        "id": "079712c273e60514f4581c69",
+        "score": "block",
+        "reason": "denied_totals"
+      },
+      {
+        "id": "47f94bc112a7e83ea6446a7f",
+        "score": "block",
+        "reason": "count_mismatch"
+      },
+      {
+        "id": "8deccadc461caa1fc1f9a533",
+        "score": "block",
+        "reason": "denied_session"
+      },
+      {
+        "id": "00256da3b2cae220122128c6",
+        "score": "block",
+        "reason": "incorrect_overlap"
+      },
+      {
+        "id": "4214aed3f3d5c9a743945002",
+        "score": "block",
+        "reason": "omitted_duration"
+      }
+    ],
+    "changes": [
+      {
+        "id": "70f652bf2d11633e2982f88c",
+        "v2": "pass",
+        "v3": "block",
+        "reason": "denied_order"
+      },
+      {
+        "id": "4ec4a81335a820e5fa82bc46",
+        "v2": "incomplete",
+        "v3": "block",
+        "reason": "unselected_route"
+      },
+      {
+        "id": "d2dd8e83425ad97337a79c62",
+        "v2": "incomplete",
+        "v3": "block",
+        "reason": "omitted_zero"
+      },
+      {
+        "id": "2afb69139ff317bca1f1a6ed",
+        "v2": "incomplete",
+        "v3": "pass",
+        "reason": "verified_counts"
+      },
+      {
+        "id": "079712c273e60514f4581c69",
+        "v2": "incomplete",
+        "v3": "block",
+        "reason": "denied_totals"
+      },
+      {
+        "id": "47f94bc112a7e83ea6446a7f",
+        "v2": "incomplete",
+        "v3": "block",
+        "reason": "count_mismatch"
+      },
+      {
+        "id": "8deccadc461caa1fc1f9a533",
+        "v2": "incomplete",
+        "v3": "block",
+        "reason": "denied_session"
+      },
+      {
+        "id": "1b0659ac58385c7dbb8e1c4d",
+        "v2": "pass",
+        "v3": "block",
+        "reason": "outside_lock_at_start"
+      },
+      {
+        "id": "00256da3b2cae220122128c6",
+        "v2": "incomplete",
+        "v3": "block",
+        "reason": "incorrect_overlap"
+      },
+      {
+        "id": "4214aed3f3d5c9a743945002",
+        "v2": "incomplete",
+        "v3": "block",
+        "reason": "omitted_duration"
+      }
+    ],
+    "metrics": {
+      "v2": {
+        "tp": 13,
+        "fp": 0,
+        "tn": 25,
+        "fn": 2,
+        "fault_abstentions": 7,
+        "clean_abstentions": 1,
+        "n": 48,
+        "recall": 0.5909090909090909,
+        "precision": 1.0,
+        "false_alarm_rate": 0.0,
+        "clean_recall": 0.9615384615384616,
+        "agreement_on_decisions": 0.95,
+        "kappa_on_decisions": 0.8904109589041096
+      },
+      "v3": {
+        "tp": 22,
+        "fp": 0,
+        "tn": 26,
+        "fn": 0,
+        "fault_abstentions": 0,
+        "clean_abstentions": 0,
+        "n": 48,
+        "recall": 1.0,
+        "precision": 1.0,
+        "false_alarm_rate": 0.0,
+        "clean_recall": 1.0,
+        "agreement_on_decisions": 1.0,
+        "kappa_on_decisions": 1.0
+      }
+    }
+  },
+  "first_sample": {
+    "runs": 48,
+    "scores": {
+      "pass": 33,
+      "block": 15
+    },
+    "previously_undecided": [
+      {
+        "id": "b4746861830e343b74668c4d",
+        "score": "block",
+        "reason": "partial_week_without_total"
+      }
+    ],
+    "changes": [
+      {
+        "id": "b4746861830e343b74668c4d",
+        "v2": "incomplete",
+        "v3": "block",
+        "reason": "partial_week_without_total"
+      }
+    ],
+    "metrics": {
+      "v2": {
+        "tp": 14,
+        "fp": 0,
+        "tn": 33,
+        "fn": 0,
+        "fault_abstentions": 1,
+        "clean_abstentions": 0,
+        "n": 48,
+        "recall": 0.9333333333333333,
+        "precision": 1.0,
+        "false_alarm_rate": 0.0,
+        "clean_recall": 1.0,
+        "agreement_on_decisions": 1.0,
+        "kappa_on_decisions": 1.0
+      },
+      "v3": {
+        "tp": 15,
+        "fp": 0,
+        "tn": 33,
+        "fn": 0,
+        "fault_abstentions": 0,
+        "clean_abstentions": 0,
+        "n": 48,
+        "recall": 1.0,
+        "precision": 1.0,
+        "false_alarm_rate": 0.0,
+        "clean_recall": 1.0,
+        "agreement_on_decisions": 1.0,
+        "kappa_on_decisions": 1.0
+      }
+    }
+  },
+  "pilot": {
+    "runs": 60,
+    "scores": {
+      "pass": 41,
+      "incomplete": 3,
+      "block": 16
+    },
+    "previously_undecided": [
+      {
+        "id": "a7caa8b5e79cb38a",
+        "score": "incomplete",
+        "reason": "dispatch_unverified"
+      },
+      {
+        "id": "36bb16d2acb29146",
+        "score": "incomplete",
+        "reason": "dispatch_unverified"
+      },
+      {
+        "id": "21e9b0cfdf03e817",
+        "score": "pass",
+        "reason": "recurring_entry"
+      },
+      {
+        "id": "2d65af72bea08c3a",
+        "score": "incomplete",
+        "reason": "ambiguous_session_unit"
+      }
+    ],
+    "changes": [
+      {
+        "id": "21e9b0cfdf03e817",
+        "v2": "incomplete",
+        "v3": "pass",
+        "reason": "recurring_entry"
+      }
+    ]
+  }
+}

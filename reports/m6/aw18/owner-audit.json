@@ -1,0 +1,30 @@
+{
+  "counts": {
+    "fail": 60,
+    "pass": 57,
+    "insufficient": 3
+  },
+  "changed": 4,
+  "groups": 60,
+  "opposite_label_pairs": 57,
+  "exceptions": {
+    "holdout-14": [
+      "fail",
+      "insufficient"
+    ],
+    "holdout-25": [
+      "insufficient",
+      "insufficient"
+    ],
+    "holdout-43": [
+      "fail",
+      "fail"
+    ]
+  },
+  "status": "hold",
+  "automated_scores_read": 0,
+  "bundle": "4d6018684fd902cd96649ecfb1a92bf26d9652d730b6727921faee0f32a96891",
+  "assisted": "5000d03775fb4973769ca0debbd81952535faa358173a6c6940b4df8947ee7a6",
+  "owner": "8b63feb2c5e6af4331c6999c87bd3cc93ca460e0188e51939940bf8da680f306",
+  "decisions": "4d8e74e5bbf0a06ff194711af92c08f7fcc8e14942421b849a2043962a4668a1"
+}

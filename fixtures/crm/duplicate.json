@@ -1,0 +1,8 @@
+{
+  "case_id": "crm-duplicate-01",
+  "family": "duplicate_delivery",
+  "fixture": "crm_empty_v1",
+  "input": {"event_ids": ["e17", "e17"], "intent": "buy"},
+  "private_expectations": {"logical_leads": 1, "max_notifications": 1},
+  "budget": {"tool_calls": 8, "seconds": 30}
+}

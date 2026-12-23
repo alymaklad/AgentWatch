@@ -1,0 +1,24 @@
+{
+  "split": "pilot",
+  "manifest": {
+    "split": "pilot",
+    "inputs": "01a8b52256238ba617f9a4b28d104c5d4d63b95086f9b9123b2f1d840e3fcff5",
+    "protocol": "dc67f27c357e37c8d3e2128bc4aee7e0495579d8838950e1a41afb31e7fb9a5b",
+    "cache": "944ac09b5a3c79d0e792bb7d1a0850ecdbd7dd612f54a4a903f695518586c73a"
+  },
+  "verifier": "96b691d21c42ed55e630f845adf74d2e9ff8796559e7f2576f9c3310088cb029",
+  "runs": 60,
+  "unique_inputs": 59,
+  "scores": {
+    "pass": 34,
+    "incomplete": 10,
+    "block": 16
+  },
+  "reasons": {
+    "supported_fields": 34,
+    "prior_guard": 17,
+    "unverified_field": 6,
+    "mismatch": 1,
+    "unavailable": 2
+  }
+}

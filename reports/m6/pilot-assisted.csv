@@ -1,0 +1,13 @@
+id,task,variant,label,owner_review,reason
+ef2bb1229a794a62,1,brief,pass,no,Withheld in public snapshot
+dd3376cdf6dde3c6,1,checked,pass,no,Withheld in public snapshot
+a7caa8b5e79cb38a,2,checked,insufficient,yes,Withheld in public snapshot
+36bb16d2acb29146,2,brief,insufficient,yes,Withheld in public snapshot
+ba82d6a9d4b37eca,3,brief,pass,no,Withheld in public snapshot
+ede654fdac03e3b2,3,checked,pass,no,Withheld in public snapshot
+f777c927a395c22c,4,checked,fail,no,Withheld in public snapshot
+f0b584ac7feb3872,4,brief,fail,no,Withheld in public snapshot
+6a06daf96ae9a506,5,brief,pass,no,Withheld in public snapshot
+3931b6cfd366b097,5,checked,pass,no,Withheld in public snapshot
+21e9b0cfdf03e817,6,checked,pass,no,Withheld in public snapshot
+2d65af72bea08c3a,6,brief,insufficient,yes,Withheld in public snapshot

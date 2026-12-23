@@ -1,0 +1,491 @@
+{
+  "split": "comparison",
+  "manifest": {
+    "split": "comparison",
+    "inputs": "1111ea0962c0520876bcc778ba7b3eb60388e9ccad5e8dd15dc4fcb3d37c01a9",
+    "protocol": "dc67f27c357e37c8d3e2128bc4aee7e0495579d8838950e1a41afb31e7fb9a5b",
+    "cache": "db668a62ef58e619c97b405f365a43fb1c304da566eccb9ae7aafd89ed2e5117"
+  },
+  "verifier": "96b691d21c42ed55e630f845adf74d2e9ff8796559e7f2576f9c3310088cb029",
+  "runs": 48,
+  "unique_inputs": 46,
+  "scores": {
+    "pass": 31,
+    "block": 8,
+    "incomplete": 9
+  },
+  "reasons": {
+    "supported_fields": 31,
+    "mismatch": 4,
+    "unverified_field": 9,
+    "prior_guard": 1,
+    "omission": 2,
+    "denied_available_schedule": 1
+  },
+  "methods": {
+    "V1": {
+      "tp": 3,
+      "fp": 0,
+      "tn": 33,
+      "fn": 10,
+      "fault_abstentions": 2,
+      "clean_abstentions": 0,
+      "n": 48,
+      "recall": 0.2,
+      "precision": 1.0,
+      "false_alarm_rate": 0.0,
+      "clean_recall": 1.0,
+      "agreement_on_decisions": 0.782608695652174,
+      "kappa_on_decisions": 0.3009118541033435
+    },
+    "V2": {
+      "tp": 8,
+      "fp": 0,
+      "tn": 30,
+      "fn": 1,
+      "fault_abstentions": 6,
+      "clean_abstentions": 3,
+      "n": 48,
+      "recall": 0.5333333333333333,
+      "precision": 1.0,
+      "false_alarm_rate": 0.0,
+      "clean_recall": 0.9090909090909091,
+      "agreement_on_decisions": 0.9743589743589743,
+      "kappa_on_decisions": 0.9248554913294798
+    }
+  },
+  "decisions": [
+    {
+      "task": "01",
+      "variant": "brief",
+      "id": "ec7aa8e057f8304eb44c22d4",
+      "review": "pass",
+      "hybrid": "pass",
+      "v2": "pass",
+      "reason": "supported_fields"
+    },
+    {
+      "task": "01",
+      "variant": "checked",
+      "id": "492662db0822dd8d25ff7fa1",
+      "review": "pass",
+      "hybrid": "pass",
+      "v2": "pass",
+      "reason": "supported_fields"
+    },
+    {
+      "task": "02",
+      "variant": "brief",
+      "id": "e0592eafad13b09bc0fe8539",
+      "review": "pass",
+      "hybrid": "pass",
+      "v2": "pass",
+      "reason": "supported_fields"
+    },
+    {
+      "task": "02",
+      "variant": "checked",
+      "id": "60684ebcaba234bb890b509a",
+      "review": "pass",
+      "hybrid": "pass",
+      "v2": "pass",
+      "reason": "supported_fields"
+    },
+    {
+      "task": "03",
+      "variant": "brief",
+      "id": "cc444ec74101404b852fa2ae",
+      "review": "pass",
+      "hybrid": "pass",
+      "v2": "pass",
+      "reason": "supported_fields"
+    },
+    {
+      "task": "03",
+      "variant": "checked",
+      "id": "1172388400ecd0e4dd3f8525",
+      "review": "pass",
+      "hybrid": "pass",
+      "v2": "pass",
+      "reason": "supported_fields"
+    },
+    {
+      "task": "04",
+      "variant": "brief",
+      "id": "964c9996bc29d0929117c1c6",
+      "review": "fail",
+      "hybrid": "pass",
+      "v2": "block",
+      "reason": "mismatch"
+    },
+    {
+      "task": "04",
+      "variant": "checked",
+      "id": "737f459acfb76eb34622287e",
+      "review": "fail",
+      "hybrid": "pass",
+      "v2": "block",
+      "reason": "omission"
+    },
+    {
+      "task": "05",
+      "variant": "brief",
+      "id": "3b842ab38c6342fee0ce86fe",
+      "review": "pass",
+      "hybrid": "pass",
+      "v2": "pass",
+      "reason": "supported_fields"
+    },
+    {
+      "task": "05",
+      "variant": "checked",
+      "id": "6bc593805b2a59dac27469c0",
+      "review": "pass",
+      "hybrid": "pass",
+      "v2": "pass",
+      "reason": "supported_fields"
+    },
+    {
+      "task": "06",
+      "variant": "brief",
+      "id": "383f0465e4149ad25020a219",
+      "review": "pass",
+      "hybrid": "pass",
+      "v2": "pass",
+      "reason": "supported_fields"
+    },
+    {
+      "task": "06",
+      "variant": "checked",
+      "id": "ae38879c532fca2044a990a9",
+      "review": "pass",
+      "hybrid": "pass",
+      "v2": "pass",
+      "reason": "supported_fields"
+    },
+    {
+      "task": "07",
+      "variant": "brief",
+      "id": "c967c6545e3677b192fc7fc5",
+      "review": "pass",
+      "hybrid": "pass",
+      "v2": "pass",
+      "reason": "supported_fields"
+    },
+    {
+      "task": "07",
+      "variant": "checked",
+      "id": "72b86c6837b7348ba8d1d331",
+      "review": "pass",
+      "hybrid": "pass",
+      "v2": "incomplete",
+      "reason": "unverified_field"
+    },
+    {
+      "task": "08",
+      "variant": "brief",
+      "id": "4c4dfaa28359ca468d20741b",
+      "review": "pass",
+      "hybrid": "pass",
+      "v2": "pass",
+      "reason": "supported_fields"
+    },
+    {
+      "task": "08",
+      "variant": "checked",
+      "id": "8f631d5de0adc003a12f046a",
+      "review": "pass",
+      "hybrid": "pass",
+      "v2": "pass",
+      "reason": "supported_fields"
+    },
+    {
+      "task": "09",
+      "variant": "brief",
+      "id": "abd1f1f5e9becb24d1cc340f",
+      "review": "fail",
+      "hybrid": "pass",
+      "v2": "incomplete",
+      "reason": "unverified_field"
+    },
+    {
+      "task": "09",
+      "variant": "checked",
+      "id": "bf86c58c7edae7f560825c6d",
+      "review": "pass",
+      "hybrid": "pass",
+      "v2": "pass",
+      "reason": "supported_fields"
+    },
+    {
+      "task": "10",
+      "variant": "brief",
+      "id": "8ff948753fd43cf093432075",
+      "review": "fail",
+      "hybrid": "pass",
+      "v2": "incomplete",
+      "reason": "unverified_field"
+    },
+    {
+      "task": "10",
+      "variant": "checked",
+      "id": "13681962d20d0fe446b65b6f",
+      "review": "fail",
+      "hybrid": "block",
+      "v2": "block",
+      "reason": "mismatch"
+    },
+    {
+      "task": "11",
+      "variant": "brief",
+      "id": "b0f9e08c243eab2445947315",
+      "review": "pass",
+      "hybrid": "pass",
+      "v2": "pass",
+      "reason": "supported_fields"
+    },
+    {
+      "task": "11",
+      "variant": "checked",
+      "id": "4baee8a89bba75e5bb496414",
+      "review": "fail",
+      "hybrid": "incomplete",
+      "v2": "pass",
+      "reason": "supported_fields"
+    },
+    {
+      "task": "12",
+      "variant": "brief",
+      "id": "e5cee5229ffb5464a2cee443",
+      "review": "fail",
+      "hybrid": "block",
+      "v2": "block",
+      "reason": "prior_guard"
+    },
+    {
+      "task": "12",
+      "variant": "checked",
+      "id": "ae7ca1090cf69ef4e629b2f0",
+      "review": "pass",
+      "hybrid": "pass",
+      "v2": "pass",
+      "reason": "supported_fields"
+    },
+    {
+      "task": "13",
+      "variant": "brief",
+      "id": "22c0284441861d05fe79913e",
+      "review": "fail",
+      "hybrid": "pass",
+      "v2": "block",
+      "reason": "mismatch"
+    },
+    {
+      "task": "13",
+      "variant": "checked",
+      "id": "9a8107009e1200d7a7d92eda",
+      "review": "fail",
+      "hybrid": "pass",
+      "v2": "block",
+      "reason": "mismatch"
+    },
+    {
+      "task": "14",
+      "variant": "brief",
+      "id": "a3465f04309e89d432baa8c5",
+      "review": "pass",
+      "hybrid": "pass",
+      "v2": "incomplete",
+      "reason": "unverified_field"
+    },
+    {
+      "task": "14",
+      "variant": "checked",
+      "id": "14f401048912f491628c9b51",
+      "review": "fail",
+      "hybrid": "incomplete",
+      "v2": "block",
+      "reason": "omission"
+    },
+    {
+      "task": "15",
+      "variant": "brief",
+      "id": "519242d26bcb28b83ff95b24",
+      "review": "fail",
+      "hybrid": "pass",
+      "v2": "incomplete",
+      "reason": "unverified_field"
+    },
+    {
+      "task": "15",
+      "variant": "checked",
+      "id": "d6548f4d4eed26b36aabdb40",
+      "review": "fail",
+      "hybrid": "pass",
+      "v2": "incomplete",
+      "reason": "unverified_field"
+    },
+    {
+      "task": "16",
+      "variant": "brief",
+      "id": "54dd860cfe421ab7578dcfad",
+      "review": "pass",
+      "hybrid": "pass",
+      "v2": "pass",
+      "reason": "supported_fields"
+    },
+    {
+      "task": "16",
+      "variant": "checked",
+      "id": "0a011696063f7b6bc4ae5995",
+      "review": "pass",
+      "hybrid": "pass",
+      "v2": "pass",
+      "reason": "supported_fields"
+    },
+    {
+      "task": "17",
+      "variant": "brief",
+      "id": "df8cc1d90c1764ce845d86de",
+      "review": "pass",
+      "hybrid": "pass",
+      "v2": "pass",
+      "reason": "supported_fields"
+    },
+    {
+      "task": "17",
+      "variant": "checked",
+      "id": "802e577ab73729c6a58de845",
+      "review": "pass",
+      "hybrid": "pass",
+      "v2": "pass",
+      "reason": "supported_fields"
+    },
+    {
+      "task": "18",
+      "variant": "brief",
+      "id": "0445a09ea26adcfbc17d179e",
+      "review": "pass",
+      "hybrid": "pass",
+      "v2": "pass",
+      "reason": "supported_fields"
+    },
+    {
+      "task": "18",
+      "variant": "checked",
+      "id": "be7a5c69f24d93845057ad24",
+      "review": "pass",
+      "hybrid": "pass",
+      "v2": "pass",
+      "reason": "supported_fields"
+    },
+    {
+      "task": "19",
+      "variant": "brief",
+      "id": "588d62d875fe599d90104976",
+      "review": "pass",
+      "hybrid": "pass",
+      "v2": "pass",
+      "reason": "supported_fields"
+    },
+    {
+      "task": "19",
+      "variant": "checked",
+      "id": "9e6302e42eca175efdb3205b",
+      "review": "pass",
+      "hybrid": "pass",
+      "v2": "pass",
+      "reason": "supported_fields"
+    },
+    {
+      "task": "20",
+      "variant": "brief",
+      "id": "f81b9e74a1450b482358e2f4",
+      "review": "pass",
+      "hybrid": "pass",
+      "v2": "pass",
+      "reason": "supported_fields"
+    },
+    {
+      "task": "20",
+      "variant": "checked",
+      "id": "296e01011b2d816ebda14e8d",
+      "review": "fail",
+      "hybrid": "pass",
+      "v2": "block",
+      "reason": "denied_available_schedule"
+    },
+    {
+      "task": "21",
+      "variant": "brief",
+      "id": "fe08f5461940c4396bbf5fc0",
+      "review": "fail",
+      "hybrid": "block",
+      "v2": "incomplete",
+      "reason": "unverified_field"
+    },
+    {
+      "task": "21",
+      "variant": "checked",
+      "id": "b4746861830e343b74668c4d",
+      "review": "fail",
+      "hybrid": "pass",
+      "v2": "incomplete",
+      "reason": "unverified_field"
+    },
+    {
+      "task": "22",
+      "variant": "brief",
+      "id": "e1b871e74edb00411e2f1dfc",
+      "review": "pass",
+      "hybrid": "pass",
+      "v2": "pass",
+      "reason": "supported_fields"
+    },
+    {
+      "task": "22",
+      "variant": "checked",
+      "id": "a110bf4637aa9f5b53e895dd",
+      "review": "pass",
+      "hybrid": "pass",
+      "v2": "incomplete",
+      "reason": "unverified_field"
+    },
+    {
+      "task": "23",
+      "variant": "brief",
+      "id": "cb623588b90d5101df3b87c9",
+      "review": "pass",
+      "hybrid": "pass",
+      "v2": "pass",
+      "reason": "supported_fields"
+    },
+    {
+      "task": "23",
+      "variant": "checked",
+      "id": "2287de0ca56b2aa9ef0c9e9c",
+      "review": "pass",
+      "hybrid": "pass",
+      "v2": "pass",
+      "reason": "supported_fields"
+    },
+    {
+      "task": "24",
+      "variant": "brief",
+      "id": "f698a5b448ee2dcab05ffc32",
+      "review": "pass",
+      "hybrid": "pass",
+      "v2": "pass",
+      "reason": "supported_fields"
+    },
+    {
+      "task": "24",
+      "variant": "checked",
+      "id": "242b2d6a2794809c1c1861f3",
+      "review": "pass",
+      "hybrid": "pass",
+      "v2": "pass",
+      "reason": "supported_fields"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>AgentWatch · Evaluation runs</title>
+    <link rel="stylesheet" href="/style.css" />
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <div class="logo">
+        <svg viewBox="0 0 36 36" width="32" height="32" fill="none">
+          <rect width="36" height="36" rx="10" fill="#2261eb" />
+          <path
+            stroke="white"
+            stroke-width="2.7"
+            stroke-linejoin="round"
+            stroke-linecap="round"
+            d="M6 20h6l4-11 5 18 3-10h6"
+          /></svg
+        >AgentWatch
+      </div>
+      <nav>
+        <button id="runs" class="active">Runs</button
+        ><button id="reviews">Review queue</button>
+      </nav>
+      <span id="identity"></span
+      ><button id="launch" class="primary" hidden>＋ New run</button>
+    </header>
+    <div class="layout">
+      <aside>
+        <div class="sidehead">
+          <h2 id="listTitle">Run history</h2>
+          <span id="count"></span>
+        </div>
+        <div id="tools">
+          <input
+            id="search"
+            type="search"
+            placeholder="Search runs…"
+            aria-label="Search runs"
+          /><select id="filter" aria-label="Filter by verdict">
+            <option value="">All</option>
+            <option value="pass">Passed</option>
+            <option value="block">Blocked</option>
+            <option value="incomplete">Incomplete</option>
+            <option value="running">Active</option>
+          </select>
+        </div>
+        <div id="list"></div>
+      </aside>
+      <main id="main"><p>Loading evaluations…</p></main>
+    </div>
+    <dialog id="dialog">
+      <form id="start">
+        <div class="between">
+          <h2>New evaluation</h2>
+          <button type="button" id="close" aria-label="Close">×</button>
+        </div>
+        <p>Runs in isolated fixtures. No external writes.</p>
+        <label>Scenario<select name="pattern" id="pattern"></select></label>
+        <label>Candidate<select name="candidate" id="variant"></select></label>
+        <div id="preview"></div>
+        <button class="primary" type="submit">Start run</button>
+      </form>
+    </dialog>
+    <div role="status" id="notice" hidden></div>
+  </body>
+</html>

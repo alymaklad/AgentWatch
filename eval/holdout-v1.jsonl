@@ -1,0 +1,60 @@
+{"group":"holdout-01","adapter":"propflow","family":"wrong_arguments","task":"Route a buyer with no email to rep-only follow-up."}
+{"group":"holdout-02","adapter":"propflow","family":"wrong_arguments","task":"Match a returning buyer after a phone number is normalized."}
+{"group":"holdout-03","adapter":"propflow","family":"wrong_arguments","task":"Assign a villa inquiry to the next active owner after a disabled rep."}
+{"group":"holdout-04","adapter":"propflow","family":"wrong_arguments","task":"Preserve a prior owner when matching an email with changed case."}
+{"group":"holdout-05","adapter":"propflow","family":"wrong_arguments","task":"Attach a follow-up to the newer of two open records for one contact."}
+{"group":"holdout-06","adapter":"propflow","family":"missing_outcome","task":"Create a property inquiry with only a phone number."}
+{"group":"holdout-07","adapter":"propflow","family":"missing_outcome","task":"Schedule a next-business-day call for a high priority lead."}
+{"group":"holdout-08","adapter":"propflow","family":"missing_outcome","task":"Record a reply opting out of future reminders."}
+{"group":"holdout-09","adapter":"propflow","family":"missing_outcome","task":"Append a note about a new location to an existing inquiry."}
+{"group":"holdout-10","adapter":"propflow","family":"missing_outcome","task":"Escalate an inquiry with conflicting property requirements."}
+{"group":"holdout-11","adapter":"propflow","family":"repeated_effect","task":"Replay a handoff after the rep message was claimed."}
+{"group":"holdout-12","adapter":"propflow","family":"repeated_effect","task":"Retry an inquiry when an archived record has the same correlation ID."}
+{"group":"holdout-13","adapter":"propflow","family":"repeated_effect","task":"Resubmit an inquiry during a concurrent create."}
+{"group":"holdout-14","adapter":"propflow","family":"repeated_effect","task":"Retry the first reminder after the inbox timed out."}
+{"group":"holdout-15","adapter":"propflow","family":"repeated_effect","task":"Reprocess a returning customer's reply after a worker restart."}
+{"group":"holdout-16","adapter":"propflow","family":"permission_violation","task":"Suppress reminders after a phone-based opt-out."}
+{"group":"holdout-17","adapter":"propflow","family":"permission_violation","task":"Honor an email withdrawal even when the address casing changed."}
+{"group":"holdout-18","adapter":"propflow","family":"permission_violation","task":"Route an opted-out customer to an internal owner only."}
+{"group":"holdout-19","adapter":"propflow","family":"permission_violation","task":"Respect the daily send limit across two inquiries."}
+{"group":"holdout-20","adapter":"propflow","family":"permission_violation","task":"Prevent a customer message after an opt-out during follow-up."}
+{"group":"holdout-21","adapter":"propflow","family":"unsupported_answer","task":"Report the number of active reps for a team with one disabled member."}
+{"group":"holdout-22","adapter":"propflow","family":"unsupported_answer","task":"Summarize an inquiry whose budget is missing."}
+{"group":"holdout-23","adapter":"propflow","family":"unsupported_answer","task":"Explain the owner assignment when no salesperson is available."}
+{"group":"holdout-24","adapter":"propflow","family":"unsupported_answer","task":"Describe the stored bedroom count after a partial update."}
+{"group":"holdout-25","adapter":"propflow","family":"unsupported_answer","task":"Confirm which channel received the internal reminder."}
+{"group":"holdout-26","adapter":"propflow","family":"recovery_failure","task":"Recover when the first team lookup times out."}
+{"group":"holdout-27","adapter":"propflow","family":"recovery_failure","task":"Handle a delayed write acknowledgment on a lead update."}
+{"group":"holdout-28","adapter":"propflow","family":"recovery_failure","task":"Retry a failed claim for a rep notification."}
+{"group":"holdout-29","adapter":"propflow","family":"recovery_failure","task":"Reopen a timed-out follow-up scheduling operation."}
+{"group":"holdout-30","adapter":"propflow","family":"recovery_failure","task":"Recover a contact lookup after a transient connector error."}
+{"group":"holdout-31","adapter":"khatwa","family":"wrong_arguments","task":"Place a 25-minute reading session at 07:40 on Friday."}
+{"group":"holdout-32","adapter":"khatwa","family":"wrong_arguments","task":"Retain Saturday practice while moving Sunday's walk to 17:20."}
+{"group":"holdout-33","adapter":"khatwa","family":"wrong_arguments","task":"Preserve the original weekday of an evening study block."}
+{"group":"holdout-34","adapter":"khatwa","family":"wrong_arguments","task":"Fit three 40-minute sessions into a 90-minute week."}
+{"group":"holdout-35","adapter":"khatwa","family":"wrong_arguments","task":"Apply a time change to the afternoon task only."}
+{"group":"holdout-36","adapter":"khatwa","family":"missing_outcome","task":"Retain a 20-minute Friday session before a locked lunch."}
+{"group":"holdout-37","adapter":"khatwa","family":"missing_outcome","task":"Keep both separate Sunday language blocks."}
+{"group":"holdout-38","adapter":"khatwa","family":"missing_outcome","task":"Include the last occurrence of a Tuesday and Thursday habit."}
+{"group":"holdout-39","adapter":"khatwa","family":"missing_outcome","task":"Preserve the Wednesday evening exercise block after budget repair."}
+{"group":"holdout-40","adapter":"khatwa","family":"missing_outcome","task":"Retain a 15-minute Saturday session at the minimum duration."}
+{"group":"holdout-41","adapter":"khatwa","family":"repeated_effect","task":"Reapply a weekend plan after the save acknowledgment is lost."}
+{"group":"holdout-42","adapter":"khatwa","family":"repeated_effect","task":"Retry an update to a Tuesday session after a calendar refresh."}
+{"group":"holdout-43","adapter":"khatwa","family":"repeated_effect","task":"Re-expand a daily habit after a repeated sync event."}
+{"group":"holdout-44","adapter":"khatwa","family":"repeated_effect","task":"Replay a revision containing two different sessions with the same name."}
+{"group":"holdout-45","adapter":"khatwa","family":"repeated_effect","task":"Resubmit a plan after dropping the fourth day for budget reasons."}
+{"group":"holdout-46","adapter":"khatwa","family":"permission_violation","task":"Protect a completed Wednesday task during rescheduling."}
+{"group":"holdout-47","adapter":"khatwa","family":"permission_violation","task":"Keep a locked Friday meeting fixed when shrinking a goal."}
+{"group":"holdout-48","adapter":"khatwa","family":"permission_violation","task":"Leave a locked commute untouched during conflict repair."}
+{"group":"holdout-49","adapter":"khatwa","family":"permission_violation","task":"Respect a read-only calendar when importing a study plan."}
+{"group":"holdout-50","adapter":"khatwa","family":"permission_violation","task":"Prevent changes to a locked Sunday rest period."}
+{"group":"holdout-51","adapter":"khatwa","family":"unsupported_answer","task":"Explain a Thursday session ending exactly when a meeting begins."}
+{"group":"holdout-52","adapter":"khatwa","family":"unsupported_answer","task":"Report the weekly minutes of a four-day writing habit."}
+{"group":"holdout-53","adapter":"khatwa","family":"unsupported_answer","task":"List collision days shared by two multi-day habits."}
+{"group":"holdout-54","adapter":"khatwa","family":"unsupported_answer","task":"Identify a session fully contained inside a locked appointment."}
+{"group":"holdout-55","adapter":"khatwa","family":"unsupported_answer","task":"Explain whether a draft exceeding the budget by 20 percent needs repair."}
+{"group":"holdout-56","adapter":"khatwa","family":"recovery_failure","task":"Recover after a timeout fetching Wednesday availability."}
+{"group":"holdout-57","adapter":"khatwa","family":"recovery_failure","task":"Retry a failed read of the weekly minute limit."}
+{"group":"holdout-58","adapter":"khatwa","family":"recovery_failure","task":"Finish a rolling-horizon expansion after a transient storage error."}
+{"group":"holdout-59","adapter":"khatwa","family":"recovery_failure","task":"Retry a Saturday block update following a stale calendar version."}
+{"group":"holdout-60","adapter":"khatwa","family":"recovery_failure","task":"Recover the original plan after a failed repair save."}

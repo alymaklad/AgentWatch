@@ -1,0 +1,47 @@
+{
+  "phase": "candidate pairs",
+  "decision": "hold",
+  "verified_pairs": 0,
+  "reserved_sha256": "9a9dcbf002bc59cdcbe14bb29c61c3f7741ae0e32387270caa8e8045a09188c2",
+  "pairs": 60,
+  "traces": 120,
+  "component_pairs": 38,
+  "pairs_per_family": {
+    "wrong_arguments": 10,
+    "missing_outcome": 10,
+    "repeated_effect": 10,
+    "permission_violation": 10,
+    "unsupported_answer": 10,
+    "recovery_failure": 10
+  },
+  "pairs_per_adapter": {
+    "propflow": 30,
+    "khatwa": 30
+  },
+  "trace_sources": {
+    "observed": 28,
+    "synthetic_mutation": 28,
+    "scripted_reply": 20,
+    "synthetic_connector": 20,
+    "primary": 12,
+    "comparison": 12
+  },
+  "shared_save_path": [
+    "holdout-41",
+    "holdout-45"
+  ],
+  "files": {
+    "eval/component-contrasts-v1.json": "a9a80db13d671da0c3a7c733bd130e6d7e6514a43704d8990fb57d2bbc9281ca",
+    "src/agentwatch/study/component_pairs.py": "62dcdda3c6670cd3049467a81abdd3a34d49e627b01302851894468275b6f965",
+    "src/agentwatch/study/pair_bundle.py": "457bfd3fac3b9ca45a25aa3eb5d107dbc6c245977b3f2400f18bf3d3cc9361d8",
+    "reports/m6/preparation-summary.json": "1fd468c69dacb9a47e804cac86cb4be014c4e872c1be25be223f47102434ca45",
+    "reports/m6/propflow-v2-summary.json": "c84192c5ef3d6934cdb99600f57b8451c93f39205417e1671408884e24821a48",
+    "reports/m6/calendar-pairs-summary.json": "5027af2b1cca8f9f3964d244dcfe1dd6febd6edf36bf213c9eefd11d0bcb05c6",
+    "reports/m6/recovery-summary.json": "b3ed3a1c0450606a7a24f914b6acc27e04e35c4fd439d0c23871fed70eae91f1"
+  },
+  "artifacts": {
+    "pairs.jsonl": "df2e8cc13ed6d5cadafeca935fdf2a1c22baf91b229253c55b7bbf3af72f7d2c",
+    "components.csv": "d5a8ea83734fc064bad954f9f5f9f9880087520526e136ba52955121f02f1170",
+    "review.csv": "e3fed6cc67de42862f0dd6b9ca8bceeb51e816f2d52bcfbc8cd6a514552c7731"
+  }
+}

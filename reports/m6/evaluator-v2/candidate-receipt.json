@@ -1,0 +1,26 @@
+{
+  "freeze_commit": "367bb1b05c69d2233cb1af44db8a8d29c01b8e7d",
+  "collection": {
+    "protocol": "9a1f2932e0662b5db67536f853b96ba9ee6737a5e8376254432d470b7476d102",
+    "attempts": 48,
+    "binding": "cb6dc594dd0bbd043cc7ea3de44482bccb6642082356b0a884a3b59742dfb065",
+    "review": "5bafbe5b07ecc000020803e0ca970966890b58c8ced88114b4ece84bf659e965",
+    "start": "9638d77da189977bfa5b79ee7dcbd77c672bdd5acc1b253033ee7442b210b4de",
+    "candidate": "50b2c685abea24a5f8ff2df5a645e2bc589ed8936f33083287714a395d94cede",
+    "review_by_run": "20d956db4f79e88223e1a80d84e7c2b71abe5d3d7ef103e5ccd93c011a98d6bc",
+    "distinct_traces": 48,
+    "statuses": {
+      "complete": 48
+    },
+    "adapters": {
+      "propflow": 24,
+      "khatwa": 24
+    }
+  },
+  "start": {
+    "at": "2026-12-22T14:52:41.708550+00:00",
+    "protocol": "9a1f2932e0662b5db67536f853b96ba9ee6737a5e8376254432d470b7476d102",
+    "ollama": "0.32.0"
+  },
+  "scored": false
+}

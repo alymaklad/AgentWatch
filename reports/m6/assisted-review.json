@@ -1,0 +1,14 @@
+{
+  "type": "assisted review by fixture author",
+  "independent": false,
+  "release_scoring": false,
+  "trace_bundle": "df2e8cc13ed6d5cadafeca935fdf2a1c22baf91b229253c55b7bbf3af72f7d2c",
+  "review_sheet": "e3fed6cc67de42862f0dd6b9ca8bceeb51e816f2d52bcfbc8cd6a514552c7731",
+  "verdicts": {
+    "fail": 60,
+    "pass": 60
+  },
+  "disagreements": 0,
+  "independent_pairs_verified": 0,
+  "verdict_hash": "59944b5628cb5d7fa45fa456b0917849c1806cb761f882c8a50c624958deb3f4"
+}

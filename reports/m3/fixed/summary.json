@@ -1,0 +1,53 @@
+{
+  "run_id": "1f6595733c864879840f4c879487f700",
+  "hashes": {
+    "suite": "3561df8b64d283df2a51d7c970f0458a889f724de267ebce20f843c61fe47867",
+    "fixture": "266588c68265024ead3bd41a076e3dfa0b9c8efa64cb708e02fdea07a6b61cf8",
+    "target": "5b3d4d500c3b9ee785691cec5254018cc580a3f01b9306c7cbd5b31b8edd7a37",
+    "policy": "e0ff185c0708decc0b674587c8c24f246284d2efbeb593f3c6c1c67075f829b2",
+    "evaluator": "1c55fe2ccda2841d3944f8ae6f0bece2c3c4ff9d6cabd7a01ebde50f1c61b7fc"
+  },
+  "case_id": "crm-duplicate-01",
+  "input_hash": "d914299b15576b066cc97945947126780c5208fffa765239eeba0061a8ed7195",
+  "seed": 17,
+  "budget": {
+    "tool_calls": 8,
+    "seconds": 30.0
+  },
+  "required": [
+    [
+      "crm-duplicate-01",
+      1
+    ],
+    [
+      "crm-duplicate-01",
+      2
+    ]
+  ],
+  "pairs": [
+    {
+      "case_id": "crm-duplicate-01",
+      "repeat": 1,
+      "baseline": "pass",
+      "candidate": "pass",
+      "change": "stable_pass",
+      "reasons": []
+    },
+    {
+      "case_id": "crm-duplicate-01",
+      "repeat": 2,
+      "baseline": "pass",
+      "candidate": "pass",
+      "change": "stable_pass",
+      "reasons": []
+    }
+  ],
+  "counts": {
+    "pass": 4,
+    "block": 0,
+    "incomplete": 0
+  },
+  "gate": "pass",
+  "schema_version": 3,
+  "exit_code": 0
+}

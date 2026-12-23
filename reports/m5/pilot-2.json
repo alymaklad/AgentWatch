@@ -1,0 +1,19 @@
+{
+  "prompt": "Investigate the CRM failure. The letters in a pattern are synthetic inquiry IDs in delivery order.\nOne unique inquiry should create one lead and at most one customer message. Diagnose the commits.\nChoose the same cause for all proposals. Map more lead IDs than unique inquiries to retry_creates_new_lead,\nmore email IDs than inquiries to duplicate_email, and zero lead IDs to missing_registration.\nCite the two lead commit event IDs in order, not the email. Propose three distinct new replay patterns\nthat include a retry. Do not propose the original pattern. Include both single and multiple inquiry cases.\nFor each pattern set leads and max_notifications equal to the number of distinct letters. JSON only.",
+  "model": [
+    {
+      "reject": "unsupported_cause"
+    },
+    {
+      "reject": "unsupported_cause"
+    },
+    {
+      "reject": "invalid_assertion"
+    }
+  ],
+  "usage": {
+    "prompt_eval_count": 402,
+    "eval_count": 182,
+    "total_duration": 3280305500
+  }
+}

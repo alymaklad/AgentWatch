@@ -1,0 +1,15 @@
+AgentWatch
+AI agent regression testing
+
+Open index.html in a browser to explore three recorded outcomes. Select
+Duplicate, Fixed or Missing data. Expand the events to see which action
+created a second lead. The page works offline with JavaScript enabled.
+
+AgentWatch.pdf is a one-page technical summary.
+agentwatch.mp4 is a silent 48-second local demonstration with on-screen text.
+preview.png shows the duplicate comparison.
+
+The command excerpts come from local runs of the CI check with two repeats.
+The HTML replay uses saved synthetic evidence. No live application or remote
+CI service is involved. The study used AI-assisted review and fell four
+detections short of its original target. Production release remains on hold.
